@@ -3456,7 +3456,25 @@
   "payablemeta.cleanfoodshop.org": "31.76.3.52",
   "lt-tcp.h1.vpnprime.ru": "45.83.87.115",
   "volumestyle.komediyatorg.net": "77.232.143.142",
-  "alphafooter.newbuzideas.org": null
+  "alphafooter.newbuzideas.org": null,
+  "turn.gosthk.site": "1.168.188.205",
+  "bgsg2.hikigo.com": "77.93.89.197",
+  "td.vmagnum.win": "66.90.91.140",
+  "e3.cdnwh.icu": "31.177.111.183",
+  "im.frnhk.xyz": "111.246.43.117",
+  "a80b5386.fi2.h1clayd.click": "13.141.36.15",
+  "5641sdds.df6h451rh.xin": "218.102.168.245",
+  "8ba6c3t.nl24.h1clayd.shop": "13.141.36.160",
+  "a3dgus.supertoolify.com": "154.40.49.216",
+  "hawthorn.falmero.store": "168.113.142.192",
+  "win2loxfde0303.gggrelay.org": "52.195.161.63",
+  "a3de.supertoolify.com": "189.24.101.243",
+  "dg3rb.ianai.it.com": "151.241.128.225",
+  "hkgb707.ifastcdncache.com": null,
+  "dddz-4-z.473221.xyz": "34.84.103.229",
+  "germanyafterpool.fun": "177.3.221.31",
+  "moonwort.gerqix.autos": "168.113.142.192",
+  "pdmv4.xiaoyan.io": "162.19.192.89"
  },
  "geo": {
   "129.151.92.223": {
@@ -72912,7 +72930,7 @@
   "103.248.228.166": {
    "country": "Singapore",
    "cc": "SG",
-   "org": "Akari Networks Pte."
+   "org": "Akari Networks"
   },
   "104.16.106.252": {
    "country": "Canada",
@@ -73417,7 +73435,7 @@
   "51.79.173.71": {
    "country": "Singapore",
    "cc": "SG",
-   "org": "OVH Singapore PTE."
+   "org": "OVH Singapore"
   },
   "62.233.39.5": {
    "country": "Russia",
@@ -73502,12 +73520,237 @@
   "94.194.166.52": {
    "country": "Mexico",
    "cc": "MX",
-   "org": "Win Ocean Service Co."
+   "org": "Win Ocean Service"
   },
   "95.182.122.83": {
    "country": "Russia",
    "cc": "RU",
    "org": "Ildar Gilmutdinov PE"
+  },
+  "1.168.188.205": {
+   "country": "Taiwan",
+   "cc": "TW",
+   "org": "Chunghwa Telecom Co."
+  },
+  "111.246.43.117": {
+   "country": "Taiwan",
+   "cc": "TW",
+   "org": "Chunghwa Telecom Co."
+  },
+  "116.213.43.43": {
+   "country": "Hong Kong",
+   "cc": "HK",
+   "org": "Lanlian International Holding Group"
+  },
+  "13.141.36.15": {
+   "country": "Romania",
+   "cc": "RO",
+   "org": "Company 6735a70607zVd5nd"
+  },
+  "13.141.36.160": {
+   "country": "Romania",
+   "cc": "RO",
+   "org": "Company 6735a70607zVd5nd"
+  },
+  "137.175.82.41": {
+   "country": "United States",
+   "cc": "US",
+   "org": "PEG TECH"
+  },
+  "146.75.32.177": {
+   "country": "United States",
+   "cc": "US",
+   "org": "Fastly"
+  },
+  "151.241.128.225": {
+   "country": "Japan",
+   "cc": "JP",
+   "org": "IPXO"
+  },
+  "154.40.49.216": {
+   "country": "United States",
+   "cc": "US",
+   "org": "NetLab Global"
+  },
+  "158.247.125.5": {
+   "country": "Colombia",
+   "cc": "CO",
+   "org": "Oracle Cloud Infrastructure"
+  },
+  "160.5.217.235": {
+   "country": "United Kingdom",
+   "cc": "GB",
+   "org": "VK Cloud Solutions"
+  },
+  "161.114.15.215": {
+   "country": "United States",
+   "cc": "US",
+   "org": "Yunyoo"
+  },
+  "162.159.192.5": {
+   "country": "Canada",
+   "cc": "CA",
+   "org": "Cloudflare"
+  },
+  "167.99.203.0": {
+   "country": "United Kingdom",
+   "cc": "GB",
+   "org": "DigitalOcean"
+  },
+  "168.113.142.192": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "VK Cloud Solutions"
+  },
+  "171.22.129.227": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "NetCrafters OU"
+  },
+  "177.3.221.31": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "Play2go - Fzco"
+  },
+  "178.18.158.17": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "GHOSTnet"
+  },
+  "185.122.167.103": {
+   "country": "United Kingdom",
+   "cc": "GB",
+   "org": "MassiveGRID"
+  },
+  "185.231.101.94": {
+   "country": "Sweden",
+   "cc": "SE",
+   "org": "No Ack Hosting"
+  },
+  "189.24.101.243": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "NetLab Global"
+  },
+  "193.181.210.205": {
+   "country": "Denmark",
+   "cc": "DK",
+   "org": "Webdock.io ApS"
+  },
+  "195.110.15.19": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "GHOSTnet"
+  },
+  "196.196.148.177": {
+   "country": "Niger",
+   "cc": "NE",
+   "org": "Fiber Grid"
+  },
+  "198.2.224.117": {
+   "country": "United States",
+   "cc": "US",
+   "org": "PEG TECH"
+  },
+  "200.96.106.2": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "Nutraver"
+  },
+  "202.155.99.212": {
+   "country": "Indonesia",
+   "cc": "ID",
+   "org": "Skydigital Telecom"
+  },
+  "218.102.168.245": {
+   "country": "Hong Kong",
+   "cc": "HK",
+   "org": "Hong Kong Telecommunications"
+  },
+  "31.177.111.183": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "SmartApe"
+  },
+  "31.77.142.19": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "SERV.HOST GROUP"
+  },
+  "34.84.103.229": {
+   "country": "Japan",
+   "cc": "JP",
+   "org": "Google Cloud"
+  },
+  "38.6.222.131": {
+   "country": "United States",
+   "cc": "US",
+   "org": "PEG TECH"
+  },
+  "38.6.222.132": {
+   "country": "United States",
+   "cc": "US",
+   "org": "PEG TECH"
+  },
+  "45.192.12.92": {
+   "country": "Poland",
+   "cc": "PL",
+   "org": "ExpressHost"
+  },
+  "45.192.203.110": {
+   "country": "Japan",
+   "cc": "JP",
+   "org": "Akile"
+  },
+  "45.67.215.111": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "Microcredit Company Zaymer PJSC"
+  },
+  "45.67.215.17": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "Microcredit Company Zaymer PJSC"
+  },
+  "45.67.215.20": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "Microcredit Company Zaymer PJSC"
+  },
+  "45.9.120.53": {
+   "country": "Germany",
+   "cc": "DE",
+   "org": "NetCrafters OU"
+  },
+  "52.195.161.63": {
+   "country": "Japan",
+   "cc": "JP",
+   "org": "AWS EC2"
+  },
+  "64.176.51.83": {
+   "country": "Japan",
+   "cc": "JP",
+   "org": "The Constant Company"
+  },
+  "66.90.91.140": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "FDCservers.net"
+  },
+  "77.93.89.197": {
+   "country": "Singapore",
+   "cc": "SG",
+   "org": "Bage Cloud"
+  },
+  "84.23.54.115": {
+   "country": "Russia",
+   "cc": "RU",
+   "org": "VK Cloud Solutions"
+  },
+  "87.84.49.206": {
+   "country": "Thailand",
+   "cc": "TH",
+   "org": "Madeala Telecom Technology"
   }
  }
 }

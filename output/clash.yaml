@@ -3,866 +3,90 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: DK+Webdock.io ApS
-  type: vless
-  server: 193.181.210.149
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  tls: true
-  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  client-fingerprint: chrome
-- cipher: aes-256-gcm
-  name: JP+Alibaba.com Singapore E-Commerce Private
-  password: '123456'
-  port: 5555
-  server: 8.216.8.185
+- name: GB+GTHost
   type: ss
-  udp: true
-  skip-cert-verify: true
-- name: SG+Oneprovider.com
-  type: vless
-  server: 103.106.229.177
-  port: 21001
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: a51c3ccb2320024a
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: CA+Cloudflare
-  type: vless
-  server: 172.66.47.56
-  port: 443
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: k9-85j.pages.dev
-  tls: true
-  servername: k9-85j.pages.dev
-  client-fingerprint: randomized
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: MX+Mutanet
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.20.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: CA+Cloudflare-2
-  type: vless
-  server: www.shopify.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v6-95o.pages.dev
-  tls: true
-  servername: v6-95o.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: SG+Datacamp
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CA+Cloudflare-3
-  type: vless
-  server: 104.26.4.57
-  port: 2087
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-  tls: true
-  servername: c7dabe95.proxy-978.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: XX+未知
-  type: vless
-  server: 109.69.20.151
-  port: 19470
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 01aab7b64049fae9
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- client-fingerprint: chrome
-  name: TW+Chunghwa Telecom
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  sni: px.ads.linkedin.com
-  type: anytls
-  x-toolall-mihomo: true
-  udp: true
-- name: GB+232web
-  type: vmess
-  server: 176.126.192.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CA+CloudFlare
-  type: vless
-  server: 188.114.96.6
-  port: 8443
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-  tls: true
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: SG+DataCamp
-  password: None
-  port: 9443
-  server: 152.233.9.239
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: US+Cloudflare
-  type: vless
-  server: 104.17.134.205
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  udp: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge.yzkvm.top
-  tls: true
-  servername: edge.yzkvm.top
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: US+AWS EC2
-  type: vless
-  server: 16.58.235.2
-  port: 443
-  uuid: a6445bc7-0c89-48fb-8e54-800b8b8cd726
-  udp: true
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=3dslc9p9bra34xpqphjztvq53y7esauoshovnm9dh0asjt15b9in9tfgegmewn12
-    headers:
-      Host: ''
-  tls: true
-  servername: aws61-4b71.ir-learn.com
-  client-fingerprint: chrome
-- name: BA+Globalhost d.o.o. - Web Hosting Solutions
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: TW+Tucd
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
-  type: hysteria2
-- name: US+Cloudflare-2
-  type: vless
-  server: 104.17.173.8
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: XX+未知-2
-  type: vless
-  server: 212.193.186.241
-  port: 9448
-  uuid: e619af60-043e-4636-878e-0add35e36791
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: sxlv9448
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 7062de7476118c96
-  servername: dzen.ru
-  client-fingerprint: firefox
-- name: SG+Datacamp-2
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: PL+HZ Na73
-  type: vless
-  server: ba59b8x.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 316b961d2852d759
-  servername: ba59b8x.nl9.hopnode.icu
-  client-fingerprint: chrome
-- name: MX+Datacamp
-  type: ss
-  server: 178.93.231.18
+  server: 38.114.120.100
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  skip-cert-verify: true
-- name: TW+VPN Consumer Taipei
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US+Linode
-  type: trojan
-  server: 170.187.134.190
-  port: 8443
-  password: cf4295378e209e70d12c5bdd017144dfd1c772d3
-  udp: true
-  tls: true
-  sni: plus.sabavision.com
-  skip-cert-verify: true
-- name: CA+Cloudflare-4
-  type: vless
-  server: 104.26.4.60
-  port: 2053
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-  tls: true
-  servername: c7dabe95.proxy-978.pages.dev
-  skip-cert-verify: true
-- name: SG+Datacamp-3
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: xmfhlpy.com
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CA+Cloudflare-5
-  type: trojan
-  server: 172.67.149.60
-  port: 443
-  password: humanity
-  udp: true
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-  tls: true
-  sni: www.ignitelimit.com
-- name: XX+未知-3
-  type: vmess
-  server: 62.220.120.105
-  port: 2088
-  uuid: f7669088-5d64-48d7-a39d-8e9148f742a2
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-- name: XX+未知-4
-  type: vless
-  server: 195.85.59.161
-  port: 8080
-  uuid: dbf403f4-b871-4446-8712-675562dbbb7b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 0221.enedrehd.workers.dev
-  skip-cert-verify: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US+Lite Info
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 176.116.35.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: US+GTHost
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.63.50
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: CH+GTHost
-  type: vmess
-  server: 178.83.209.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US+GTHost-2
-  type: vmess
-  server: 172.252.128.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: US+Datacamp
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.59.70.18
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: ZA+Microsoft Azure Cloud
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: HK+BGP Network
-  type: vless
-  server: 27.50.48.102
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-  tls: true
-  servername: vless2-8vx.pages.dev
-- name: CA+Cloudflare-6
-  type: trojan
-  server: 104.16.72.101
-  port: 443
-  password: 6c862415-30d2-4813-8e49-42e99a0bd415
-  udp: true
-  network: ws
-  ws-opts:
-    path: /us-gllc@ThePackageCom
-    headers:
-      Host: space.byu.id.yxls.eu.cc
-  tls: true
-  sni: space.byu.id.yxls.eu.cc
-- cipher: aes-256-gcm
-  name: XX+未知-5
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 78.105.114.9
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: XX+未知-6
-  type: vless
-  server: 5.35.93.204
-  port: 19463
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 020709fcf2a06031
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: JP+UAB Cherry Servers
-  type: vless
-  server: 88.216.193.204
-  port: 443
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: cb8f5700dbc2f15f
-  servername: jp.bvps.cloud
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: HK+Datacamp
-  type: ss
-  server: 151.247.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: CA+CloudFlare-2
-  type: trojan
-  server: 188.114.96.4
-  port: 2083
-  password: nzrc4ma4087c1ukr
-  udp: true
-  network: httpupgrade
-  tls: true
-  sni: dl2.rahetejarat.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: US+Cdnext LAX
-  password: 'null'
-  port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: JP+Alpha JP Sub1
-  port: 443
-  server: fan.571589.xyz
-  sni: fan.571589.xyz
-  tls: true
-  type: http
-  username: bnVsbDpudWxs
-  udp: true
-- name: HK+Dreamfii HK
-  type: vless
-  server: 179.69.116.216
-  port: 2083
-  uuid: f49f19c4-2c6c-42c7-8e28-89110daf3198
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-b8141146c0a9
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: XX+未知-7
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.36.18
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: NL+Datacamp
-  type: vless
-  server: 82.23.165.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: SG+Datacamp-4
-  type: vmess
-  server: 178.83.114.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    headers:
-      Host: xmfhlpy.com
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: XX+未知-8
-  type: vless
-  server: mosdownloand.song69.fun
-  port: 10463
-  uuid: 43af3730-a906-4937-8c78-058dafe6260a
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: ''
-  servername: mosdownloand.song69.fun
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: KH+GSL Networks Pty
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 164.37.216.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: HK+Datacamp-2
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  name: JP+Linode
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  server: 139.162.91.137
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-- name: US+Cloudflare-3
-  type: vless
-  server: 172.66.129.65
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  ws-opts:
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-  tls: true
-  servername: jghj-4yv.pages.dev
-  client-fingerprint: chrome
-- name: NL+Greenhost
-  type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  skip-cert-verify: true
-- name: JP+Datacamp
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: SG+Baxet Group
-  type: vless
-  server: 192.124.176.70
-  port: 443
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  udp: true
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  tls: true
-  servername: iok.yunn.me
-  client-fingerprint: chrome
-- name: CA+Cloudflare-7
-  type: trojan
-  server: 104.18.32.47
-  port: 443
-  password: humanity
-  udp: true
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.multiplydose.com
-  tls: true
-  sni: www.multiplydose.com
-- name: TW+Google Cloud
-  type: trojan
-  server: tw.wuotanz.xyz
-  port: 443
-  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  sni: tw.wuotanz.xyz
-  client-fingerprint: chrome
-- name: NL+Datacamp-2
-  type: vmess
-  server: 82.23.165.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CA+Cloudflare-8
-  type: vless
-  server: ip.sb
-  port: 2083
-  uuid: 831e9803-ff89-4a97-8eb4-9dca8b534c02
-  udp: true
-  network: xhttp
-  tls: true
-  servername: rnus1.466688.xyz
-  client-fingerprint: chrome
   skip-cert-verify: true
 - name: HK+Sun Network
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.89
-  sni: vk.com%22
+  sni: https://t.me/clashv8
   type: hysteria2
-- name: TW+Scloud
-  type: vmess
-  server: 165.154.195.38
-  port: 35034
-  uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
-  alterId: 0
-  cipher: auto
+- name: US+Globaltelehost Corp
+  type: ss
+  server: 38.64.138.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: SG+Datacamp-5
+- name: GE+Serv.Ge
+  password: None
+  port: 443
+  server: 195.54.178.210
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: DE+GTHost
   type: vmess
-  server: 178.83.114.69
+  server: 151.242.31.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: HK+IPXO
-  type: vless
-  server: bcfac2g.pl4.fernpath.top
-  port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: a3bc68a87656
-  tls: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: SG+Datacamp
+  network: tcp
+  port: 52014
   reality-opts:
-    public-key: ''
-    short-id: ed2826587d6cd9a7
-  servername: bcfac2g.pl4.fernpath.top
-  client-fingerprint: firefox
-- name: FR+AWS EC2
-  type: ss
-  server: 15.188.83.36
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: BZ+Umpire Associates
-  type: vmess
-  server: 203.30.191.3
-  port: 443
-  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /AUIKN8AU
-    headers:
-      Host: oplg1.cfcdn2.xyz
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.25
+  servername: cloudflare.com
   tls: true
-- name: XX+未知-9
   type: vless
-  server: 213.165.35.216
-  port: 443
-  uuid: eb03ddc0-0f69-4190-a1b4-be3653af7a97
   udp: true
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: ''
-  tls: true
-  servername: usersilver.comparecarprices.org
-  client-fingerprint: firefox
-- name: TW+NOT TFN
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 160.187.100.109
-  sni: vpn-tw-002.fastervpn.world
-  type: hysteria2
-- name: CA+Cloudflare-9
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: ES+Ionos Cloud PL LGR
   type: vless
-  server: redis.com
+  server: 94.143.138.159
   port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: wallweb-4ez.pages.dev
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
   tls: true
-  servername: wallweb-4ez.pages.dev
-- name: RU+Olha Popsuiko
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+- name: GB+Datacamp
   type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  server: 82.110.60.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-  tls: true
-  servername: st3b6e5.rumedia-cdn.com
-  client-fingerprint: firefox
-  skip-cert-verify: true
-- name: XX+未知-10
-  type: vless
-  server: 109.69.20.151
-  port: 19478
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: MediaStreamService
   tls: true
   reality-opts:
     public-key: ''
-    short-id: c4e81a2b7d90f13e
-  servername: m.vk.com
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- cipher: aes-256-gcm
-  name: JP+Alibaba.com Singapore E-Commerce Private-2
-  password: '123456'
-  port: 5555
-  server: 8.209.253.213
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-10
-  type: vless
-  server: 104.18.41.190
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-  tls: true
-  servername: ex3r.qzz.io
-  client-fingerprint: chrome
-- name: TW+NOT TFN-2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
-  type: hysteria2
-- name: SG+Datacamp-6
+  flow: xtls-rprx-vision
+- name: US+GTHost
   type: vmess
-  server: 178.83.114.35
+  server: 76.9.109.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -872,17 +96,185 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US+GTHost-3
+- name: SG+Datacamp-2
+  type: vless
+  server: 178.83.114.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: US+OVH US
   type: ss
-  server: 216.122.186.18
+  server: 15.204.109.149
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: GB+232web-2
+- name: FR+RCS Technologies FZE
+  type: vless
+  server: 9.247.23.209
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: ''
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: FR+GLOBALTELEHOST Corp
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: US+Globaltelehost Corp-2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.11
+  type: ss
+  udp: true
+  skip-cert-verify: true
+- name: TW+Chunghwa Telecom
+  type: trojan
+  server: zephyr-tw2.bpca2026.top
+  port: 443
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  udp: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zephyr-tw2.bpca2026.top
+- name: CA+Cloudflare
+  type: vless
+  server: 172.64.149.1
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  tls: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  client-fingerprint: chrome
+- name: US+Cloudflare
+  type: vless
+  server: 104.19.151.219
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+- name: KR+OVH
+  type: vless
+  server: 82.41.188.145
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: c03a3603d7c73b68
+  servername: 5852aax.pl7.fernpath.top
+- name: PL+OVH Sp. z o. o
   type: vmess
-  server: 176.126.194.24
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+  skip-cert-verify: true
+- name: NL+Scaleway
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: ZA+Datacamp
+  type: ss
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-2
+  type: vless
+  server: 162.159.237.103
+  port: 8443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: mohammad38526.pages.dev
+  tls: true
+  servername: mohammad38526.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: FR+OVH
+  password: freeuser1
+  port: 9251
+  server: fr012.freeconnect.link
+  sni: fr012.freeconnect.link
+  tls: true
+  type: http
+  udp: true
+  username: freeuser1
+  skip-cert-verify: true
+- name: HK+Sun Network-2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  sni: https://t.me/wangcai2üá
+  type: hysteria2
+- name: KR+Oracle Cloud Infrastructure
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+- name: CA+GTHost
+  type: vmess
+  server: 178.93.212.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -891,44 +283,278 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: ES+SR DC Mad1
-  type: trojan
-  server: 185.18.250.252
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: US+PEG-SG
+  password: dongtaiwang.com
+  port: 20022
+  server: 38.174.184.194
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+  udp: true
+- name: HK+Xnnet
+  type: vless
+  server: 45.135.119.123
   port: 443
-  password: humanity
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   network: ws
   ws-opts:
-    path: /assignment
+    path: /go.php/products
     headers:
-      Host: www.multiplydose.com
+      Host: v1n3.11676767.xyz
   tls: true
-  sni: www.multiplydose.com
-  client-fingerprint: chrome
-- name: AL+HOST AL Network
-  port: 443
-  server: 87.120.103.242
-  sub_tag: R002-260618
-  tls: true
-  type: http
+  servername: v1n3.11676767.xyz
+- name: TW+VPN Consumer Taipei
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CZ+Iron Hosting Centre
+  type: vless
+  server: 185.72.10.59
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+- name: CA+Cloudflare-3
+  type: vless
+  server: 104.21.0.87
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+- name: KR+KOR VULTR
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+Cloudflare-2
+  type: vless
+  server: 104.17.164.132
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  network: ws
+  ws-opts:
+    path: '%2Fstatic%2Fsort%2Fproxyip%3DProxyIP.JP.CMLiussss.net%3Fed%3D2560fp%3Dchrome'
+    headers:
+      Host: hhh-73a.pages.dev
+  tls: true
+  servername: hhh-73a.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: AR+Lunarnaut
+  type: vless
+  server: 89.40.166.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-4
+  type: vless
+  server: 172.64.159.45
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  client-fingerprint: chrome
+- name: CH+DataCamp
+  type: ss
+  server: 79.127.184.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: GB+Easynet
+  type: vless
+  server: 87.82.61.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: JP+Oracle Cloud Infrastructure
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+  skip-cert-verify: true
+- name: US+GTHost-2
+  type: ss
+  server: 169.197.141.193
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SG+Datacamp-3
+  type: vmess
+  server: 178.83.114.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: VN+Vinasite Viet NAM Company
+  type: vless
+  server: node1.csnety.com
+  port: 58111
+  uuid: 689c6e4f-8974-4fdb-8a35-cf2959277448
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: 09
+  servername: v1-dy.ixigua.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: BE+Datacamp
+  type: vless
+  server: 82.152.192.184
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: US+GTHost-4
+  name: SG+Datacamp-4
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 50.3.39.7
+  server: 149.88.106.68
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: JP+Datacamp-2
+- name: CA+Cloudflare-5
+  type: vless
+  server: 104.27.56.173
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-c67e6a7b76e9
+  udp: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/c67e6a7b76e9
+    headers:
+      Host: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
+  tls: true
+  servername: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
+  client-fingerprint: ios
+- name: CA+Cloudflare-6
+  type: vless
+  server: 172.64.145.202
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: newwk1.f1w.de5.net
+  tls: true
+  servername: newwk1.f1w.de5.net
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: DE+GTHost-2
+  type: vless
+  server: 151.242.31.133
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: DE+GTHost-3
+  type: vless
+  server: 151.242.31.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: NL+GTHost
   type: vmess
-  server: 82.47.148.33
+  server: 95.155.131.132
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -937,42 +563,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: DE+Paul Sagov
-  type: vless
-  server: dc56f0g.pl6.hopnode.icu
+- name: GB+DigitalOcean
+  password: e4b72b531a2d10900519
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
+  server: 206.189.118.214
+  sni: cebd76d6.acsnet.co
+  sub_tag: R002-260618
   tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: firefox
-- name: HK+Sakura International Investment
-  type: vless
-  server: 152.175.6.229
-  port: 31884
-  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  type: http
   udp: true
-  tls: true
-  servername: hk010.zestapp778.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: PL+OVH Sp. z o. o
-  type: ss
-  server: 51.83.192.80
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-  skip-cert-verify: true
-- name: SG+Datacamp-7
+  username: testuser1
+- name: SE+Datacamp
   type: vmess
-  server: 178.83.114.89
+  server: 151.247.88.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -981,22 +584,69 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US+Globaltelehost Corp
-  type: vmess
-  server: 38.64.138.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: CA+Cloudflare-7
+  type: vless
+  server: 172.67.75.52
+  port: 2083
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
+  network: ws
   ws-opts:
     path: /
     headers:
-      Host: xmfhlpy.com
+      Host: c7dabe95.proxy-978.pages.dev
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  client-fingerprint: random
+  skip-cert-verify: true
+- name: US+GTHost-3
+  type: ss
+  server: 162.251.62.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-8
+  type: vless
+  server: 104.18.32.47
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+  tls: true
+  servername: nuclear.us.kg
+  client-fingerprint: chrome
+- name: CA+Cloudflare-9
+  type: vless
+  server: 104.26.6.109
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: pilot4f8f.pages.dev
+  tls: true
+  servername: pilot4f8f.pages.dev
+  skip-cert-verify: true
+- name: GB+Datacamp-2
+  type: vmess
+  server: 82.110.60.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: XX+未知-11
+- name: HK+Ipxo
   type: vless
   server: 2.27.109.236
   port: 443
@@ -1010,39 +660,94 @@ proxies:
   tls: true
   servername: v9-eim.pages.dev
   client-fingerprint: chrome
-- name: CA+Cloudflare-11
-  type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ''
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: CA+Cloudflare-12
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ''
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: CA+Cloudflare-13
+- name: US+Cloudflare-3
   type: vless
-  server: 172.64.154.86
+  server: 172.64.152.9
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  tls: true
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: US+Lite Info
+  type: vmess
+  server: 45.86.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-10
+  type: vless
+  server: 104.19.47.188
+  port: 8443
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: go.iranfree.de5.net
+  tls: true
+  servername: go.iranfree.de5.net
+  client-fingerprint: edge
+  skip-cert-verify: true
+- name: GB+Datacamp-3
+  type: vmess
+  server: 82.153.233.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-11
+  type: vless
+  server: 104.17.132.173
+  port: 2083
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: mohammad38526.pages.dev
+  tls: true
+  servername: mohammad38526.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: CA+CloudFlare
+  type: vless
+  server: 188.114.97.176
+  port: 2096
+  uuid: c08498df-c401-4371-b517-159ccd497137
+  udp: true
+  network: ws
+  ws-opts:
+    path: /stream/DEVCOP/159ccd497137/cf-direct?ed=2048
+    headers:
+      Host: vota-hp92.kabe-j644wz.workers.dev
+  tls: true
+  servername: vota-hp92.kabe-j644wz.workers.dev
+  client-fingerprint: random
+  skip-cert-verify: true
+- name: CA+Cloudflare-12
+  type: vless
+  server: 172.64.148.193
   port: 443
   uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   udp: true
@@ -1054,94 +759,247 @@ proxies:
   tls: true
   servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
   client-fingerprint: chrome
-- name: CA+Cloudflare-14
-  type: vless
-  server: 172.67.73.75
-  port: 8443
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+- name: AU+VPN Consumer Sydney
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /blog/directory
-    headers:
-      Host: d39333476.pages.dev
   tls: true
-  servername: d39333476.pages.dev
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: CA+Cloudflare-15
-  type: vless
-  server: 104.16.254.25
-  port: 2087
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+- name: US+GTHost-4
+  type: ss
+  server: 167.17.69.4
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: ws
-  ws-opts:
-    path: /ep
-    headers:
-      Host: d39333476.pages.dev
-  tls: true
-  servername: d39333476.pages.dev
-  client-fingerprint: chrome
   skip-cert-verify: true
-- name: CA+CloudFlare-3
-  type: vless
-  server: 188.114.96.3
+- name: TW+Chunghwa Telecom-2
+  password: 2902c46c8493
   port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  server: rtifgjdr.df6h451rh.xin
+  sni: rtifgjdr.df6h451rh.xin
+  type: anytls
   udp: true
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-  tls: true
-  servername: nuclear.us.kg
-- name: CA+Cloudflare-16
+- name: CA+Cloudflare-13
   type: vless
-  server: londonstockexchange.com
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  server: 172.67.163.208
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: wallweb-4ez.pages.dev
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
   tls: true
-  servername: wallweb-4ez.pages.dev
-  client-fingerprint: chrome
-- name: JP+Ipxo
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: edge
+  skip-cert-verify: true
+- name: US+GTHost-5
   type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  server: 50.3.39.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US+M247 Ltd Las Vegas
+  type: vmess
+  server: 185.242.5.234
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: NL+Servers Tech Fzco
+  type: vless
+  server: 93.183.91.207
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /
     headers:
-      Host: ''
-  skip-cert-verify: true
-- name: SG+GCL
-  type: trojan
-  server: precise-bream.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-- name: XX+未知-12
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+- name: GB+Datacamp-4
   type: ss
-  server: 34.240.16.13
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: pOAzEk4URiHocY7dhJOysYe5E/yH936q32YTZmdJiMw=
+  server: 82.153.233.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: JP+Datacamp-3
+  skip-cert-verify: true
+- name: VN+Vinasite Viet NAM Company-2
+  type: vless
+  server: node1.csnety.com
+  port: 62697
+  uuid: 689c6e4f-8974-4fdb-8a35-cf2959277448
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: b91c3c
+  servername: v1-dy.ixigua.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: SG+未知
   type: vmess
-  server: 82.47.148.15
+  server: 91.124.168.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: HK+Datacamp
+  type: ss
+  server: 87.83.171.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SG+Oracle Cloud Infrastructure
+  type: vless
+  server: 140.245.114.190
+  port: 443
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: cj1-e06.pages.dev
+  tls: true
+  servername: cj1-e06.pages.dev
+  client-fingerprint: random
+- client-fingerprint: chrome
+  name: TW+Chunghwa Telecom-3
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  type: anytls
+  x-toolall-mihomo: true
+  udp: true
+- name: CA+Cloudflare-14
+  type: vless
+  server: 104.17.148.111
+  port: 2053
+  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn-1fj.pages.dev
+  tls: true
+  servername: vpn-1fj.pages.dev
+  client-fingerprint: ios
+  skip-cert-verify: true
+- name: CA+Cloudflare-15
+  type: vless
+  server: 172.67.67.89
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+- name: US+OVH US-2
+  type: ss
+  server: 15.204.107.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: NL+Cdn77 AMS
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: CA+Cloudflare-16
+  type: vless
+  server: 172.66.45.42
+  port: 2096
+  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+  udp: true
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiek9GRkhzRHROb3o1IiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19
+    headers:
+      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+  tls: true
+  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: HK+Antbox Network
+  type: vless
+  server: 45.192.223.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  network: ws
+  ws-opts:
+    path: telegram-wangcai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+  tls: true
+  servername: notls.lukongtou.eu.org
+- name: TR+Netlen Internet Hizmetleri Ltd. Sti
+  type: vless
+  server: 188.132.174.92
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+  tls: true
+  servername: v1n3.11676767.xyz
+- name: US+GTHost-6
+  type: ss
+  server: 142.202.49.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: JP+Datacamp
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1153,67 +1011,281 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: HK+Alibaba Cloud - HK
-  type: vmess
-  server: 47.86.167.194
-  port: 800
-  uuid: f2c67cae-c09d-4739-947d-f5302d87a3c0
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /x
-    headers:
-      Host: sjskendn.dingtalk.com
-  skip-cert-verify: true
-- name: CA+Carrera en Linea
-  port: 9443
-  server: 198.44.142.27
-  skip-cert-verify: true
-  sub_tag: P002-260618
+- name: FR+OVH-2
+  password: freeuser1
+  port: 9251
+  server: fr003.freeconnect.link
+  sni: fr003.freeconnect.link
   tls: true
   type: http
   udp: true
-- name: RO+Datacamp
+  username: freeuser1
+  skip-cert-verify: true
+- name: NL+Datacamp
   type: ss
-  server: 149.102.239.195
+  server: 147.90.31.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: IN+GSL Networks Pty
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: US+GTHost-7
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.178.230
+  type: ss
   udp: true
   skip-cert-verify: true
-- name: HK+IPXO-2
+- name: TW+VPN Consumer Taipei-2
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: FR+OVH-3
   type: vless
-  server: 39fa1bx.nl28.hopnode.icu
-  port: 443
-  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
+  server: 46.105.222.155
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  network: xhttp
   tls: true
   reality-opts:
     public-key: ''
-    short-id: a4c729a66fc5a530
-  servername: 39fa1bx.nl28.hopnode.icu
-  client-fingerprint: firefox
-- name: US+Datacamp-2
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: TW+Chunghwa Telecom-4
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: SG+Datacamp-5
   type: ss
-  server: 31.59.70.9
+  server: 149.88.107.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: SG+Datacamp-8
+- name: JP+Datacamp-2
+  type: ss
+  server: 163.8.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: NO+Datacamp
   type: vmess
-  server: 178.83.114.26
+  server: 84.75.165.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: JP+Datacamp-3
+  type: vless
+  server: 82.47.148.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: AE+Yandex.Cloud
+  type: vless
+  server: cdn-ya.shamanapp.online
+  port: 443
+  uuid: 40c8a202-4b7f-45a6-b0aa-37db0fac4df8
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cdn-ya.shamanapp.online
+  client-fingerprint: firefox
+- name: NL+Rapidseedbox
+  type: vless
+  server: 45.128.76.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+  tls: true
+  servername: notls.lukongtou.eu.org
+- name: US+Cloudflare-4
+  type: trojan
+  server: 104.16.229.45
+  port: 443
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: musetest.pages.dev
+  tls: true
+  sni: musetest.pages.dev
+  client-fingerprint: chrome
+- name: AU+VPN Consumer Sydney-2
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+LogicWeb
+  port: 9443
+  server: 149.57.28.9
+  skip-cert-verify: true
+  sni: 149.57.28.9
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: FI+Hetzner Online
+  type: vless
+  server: s.vnexjet.ir
+  port: 2086
+  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-17
+  type: vless
+  server: 162.159.130.234
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vp17.1145678.xyz
+  tls: true
+  servername: vp17.1145678.xyz
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: CA+Cloudflare-18
+  type: vless
+  server: 104.18.33.254
+  port: 2053
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  network: ws
+  ws-opts:
+    path: /member
+    headers:
+      Host: d39333476.pages.dev
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: US+Cloudflare-5
+  type: vless
+  server: 104.17.188.51
+  port: 2087
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  network: ws
+  ws-opts:
+    path: /intro/article
+    headers:
+      Host: d39333476.pages.dev
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: CA+Cloudflare-19
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: true
+- name: HK+Datacamp-2
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+GoDaddy.com
+  type: ss
+  server: 148.72.132.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: IT+Datacamp
+  type: ss
+  server: 81.22.36.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: US+Lite Info-2
+  network: tcp
+  port: 11371
+  server: 176.116.33.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: HK+Hong Kong Broadband Network
+  type: vless
+  server: 506b696f-183f-4d4c-b381-06dc945a81ba.c65e104a-80a7-476b-baf1-cf753fec1eb7.byteprivatelink.com
+  port: 443
+  uuid: cec542a5-a6c2-44c0-83ca-1da985b659bf
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: 3c24a409
+  servername: tw.archive.ubuntu.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+- name: DE+Datacamp
+  type: vmess
+  server: 217.216.246.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1235,373 +1307,133 @@ proxies:
   servername: www.lamer.com.sg
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- alterId: 0
-  cipher: auto
-  name: US+GTHost-5
-  network: tcp
-  port: 1270
-  server: 162.251.61.162
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: SE+Datacamp-2
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: JP+DataCamp
-  type: ss
-  server: 149.22.87.240
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: FI+Global Connectivity Solutions LLP
-  type: vless
-  server: 193.233.199.233
-  port: 8443
-  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 5f72ca3cb6ccd3f7
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: US+Cloudflare-4
-  type: vless
-  server: 104.18.43.8
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammad38526.pages.dev
-  tls: true
-  servername: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: NL+FDCservers.net
-  type: vless
-  server: user.betust.net
-  port: 443
-  uuid: 33f3c1ee-f026-4f3f-bed3-8c7c01de8a96
-  udp: true
-  network: raw
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: c1064ddb
-  servername: user.betust.net
-  client-fingerprint: ios
-  flow: xtls-rprx-vision
-- name: HK+G-Core Labs
-  type: trojan
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-- name: CA+CloudFlare-4
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-  tls: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-  client-fingerprint: chrome
-- name: CA+Cloudflare-17
-  type: vless
-  server: 104.17.129.74
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammad38526.pages.dev
-  tls: true
-  servername: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: AU+G-Core Labs
-  type: trojan
-  server: 87.121.33.206
-  port: 443
-  password: UX82473651
-  udp: true
-- name: XX+未知-13
-  type: vless
-  server: 5.35.93.204
-  port: 19470
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 01aab7b64049fae9
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: TW+VPN Consumer Taipei-2
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: US+Cloudflare-5
-  type: vless
-  server: 104.21.89.88
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  tls: true
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: GB+M247
-  password: ''
-  port: 9443
-  server: 37.221.113.162
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: GB+AWS EC2
-  type: vless
-  server: 13.134.85.193
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  skip-cert-verify: true
-- name: US+Oracle Cloud Infrastructure
-  password: 7afc60e328294e377a62701d4678e4d0
-  port: 443
-  server: 129.153.202.120
-  sni: www.bing.com
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: SG+VPN Consumer Singapore
-  network: tcp
-  port: 1270
-  server: 158.173.142.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: CA+Cloudflare-18
-  type: vmess
-  server: fly-consortium-coalition-source.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: fly-consortium-coalition-source.trycloudflare.com
-  tls: true
-  servername: fly-consortium-coalition-source.trycloudflare.com
-- name: TW+VPN Consumer Taipei-3
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
+  server: 151.247.88.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: HK+Tencent Cloud Computing
-  type: vless
-  server: 43.159.7.40
-  port: 443
-  uuid: d65700f9-cac0-4178-8464-0e151e8c10ff
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: '8341'
-  servername: media-hkg-relay.appcli.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: KR+KOR VULTR
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: XX+未知-14
-  type: vless
-  server: 104.19.192.197
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-- name: NL+Fortis
-  type: vless
-  server: 212.22.74.52
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  tls: true
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: PL+Doprax ApS
-  type: trojan
-  server: it-tr.pasar2.avqu.ir
-  port: 443
-  password: VQkStTXB2NZQTQUrsuVK26eR8L1vV6Am
-  udp: true
-  tls: true
-  sni: pasar2.avqu.ir
-  client-fingerprint: chrome
-- name: JP+Alibaba.com Singapore E-Commerce Private-3
-  type: ss
-  server: 8.209.197.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
   skip-cert-verify: true
 - name: US+Cloudflare-6
-  type: trojan
-  server: 104.21.24.95
-  port: 443
-  password: Telegram_healer_config
+  type: vless
+  server: 104.17.130.249
+  port: 2096
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
   udp: true
   network: ws
   ws-opts:
-    path: /tr/zJi4ccv7FeEo780U?ed=2560
+    path: /fp=chrome
     headers:
-      Host: ''
+      Host: edge.yzkvm.top
   tls: true
-  sni: 1V95V6TjywCyTbAHl7f7Lx8b27G.L4495eYcqmsE9he0yVoEMJFc4IBYf-4.wORkERS.DeV
+  servername: edge.yzkvm.top
   client-fingerprint: chrome
-  alpn:
-  - http/1.1
-- name: US+GTHost-6
+  skip-cert-verify: true
+- name: US+GTHost-8
+  type: vmess
+  server: 173.232.182.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-20
+  type: vless
+  server: 162.159.198.1
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+  tls: true
+  servername: v9-eim.pages.dev
+  client-fingerprint: chrome
+- name: NO+Datacamp-2
+  type: vless
+  server: 84.75.165.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- client-fingerprint: firefox
+  name: SG+GSL Networks Pty
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js
+    short-id: 61c7ad85793e9bb4
+  server: 203.27.106.51
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e75a9a41-8a5b-4856-b374-cba1b4e31c38
+- name: BE+Datacamp-2
+  type: vless
+  server: 82.152.192.44
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-21
+  type: vless
+  server: 172.66.47.45
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: wk1.f1w.de5.net
+  tls: true
+  servername: wk1.f1w.de5.net
+  client-fingerprint: safari
+  skip-cert-verify: true
+- name: BE+Datacamp-3
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+GTHost-9
   type: ss
-  server: 45.43.206.90
+  server: 66.163.125.62
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: US+objx.net
+- name: PL+Datacamp
   type: vmess
-  server: 67.220.73.211
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: TW+NTT America
-  type: vless
-  server: 207.56.137.51
-  port: 443
-  uuid: 01ada9fb-fa2f-45da-a0d0-bce80cdf433b
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: f713561d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: US+Cloudflare-7
-  type: vless
-  server: 104.21.57.86
-  port: 443
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  udp: true
-  network: ws
-  ws-opts:
-    path: /sync
-    headers:
-      Host: flow-turbo-727.deloy10120.workers.dev
-  tls: true
-  servername: flow-turbo-727.deloy10120.workers.dev
-  client-fingerprint: chrome
-- name: XX+未知-15
-  type: ss
-  server: 15.224.216.234
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: SG+Tencent Cloud Computing
-  type: ss
-  server: 43.160.157.206
-  port: 18888
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
-  udp: true
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP+Nearoute
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: GB+Cdn77 LON TEL
-  password: None
-  port: 9443
-  server: 84.17.50.129
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: BE+Datacamp
-  type: vmess
-  server: 82.152.192.64
+  server: 178.95.224.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1610,247 +1442,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US+Cloudflare-8
-  type: trojan
-  server: 172.64.156.152
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+- name: CH+Datacamp
+  type: vmess
+  server: 178.94.213.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
   tls: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-- name: CA+Cloudflare-19
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: HK+Sakura Network
   type: vless
-  server: 172.64.159.45
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  server: a2.xtssc.top
+  port: 34150
+  uuid: 6ccee95b-e0cb-4a2d-9439-6664fba3f70c
   udp: true
-  network: ws
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
   tls: true
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  client-fingerprint: chrome
-- name: CA+Cloudflare-20
-  type: vless
-  server: 104.18.33.45
-  port: 443
-  uuid: 5b716e51-489e-4e97-b5c8-dd10803eff93
-  udp: true
-  network: ws
-  ws-opts:
-    path: 'Telegram channel : @pandavpntc'
-    headers:
-      Host: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.dev
-  tls: true
-  servername: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.dev
-  client-fingerprint: chrome
-- name: CA+Cloudflare-21
-  type: trojan
-  server: 162.159.60.167
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  sni: hhcm.hhxaf.cc.cd
-- name: DE+CLOUDFLARE
-  type: vless
-  server: 141.101.90.101
-  port: 443
-  uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.notoj58234.workers.dev
-  tls: true
-  servername: worker3.notoj58234.workers.dev
-  client-fingerprint: chrome
-- name: HK+Sun Network-2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252581%2525bf%2525c3%25259f%2525c2%2525ab%2525e2%252581%2525bf%2525c3%25259f
-  type: hysteria2
+  reality-opts:
+    public-key: ''
+    short-id: 6bee0b0f0d2ff147
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
 - name: CA+Cloudflare-22
-  type: vless
-  server: 104.16.243.122
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  tls: true
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  client-fingerprint: ios
-  skip-cert-verify: true
-- name: CA+Cloudflare-23
-  type: vless
-  server: 172.67.68.157
-  port: 8443
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-  tls: true
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: NL+Astra Networks
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
-- name: HK+AWS EC2
-  type: ss
-  server: 95.40.120.162
-  port: 8316
-  cipher: chacha20-ietf-poly1305
-  password: ljqdalu13..
-  udp: true
-  skip-cert-verify: true
-- name: JP+Datacamp-4
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: HK+IPXO-3
-  type: vless
-  server: a5f590g.nl15.fenwould.pics
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: fc8e5fe34703dbb7
-  servername: a5f590g.nl15.fenwould.pics
-  client-fingerprint: firefox
-- name: MY+DataCamp
-  password: None
-  port: 9443
-  server: 152.233.3.14
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: CA+Cloudflare-24
-  type: vless
-  server: cf-cname.xingpingcn.top
-  port: 443
-  uuid: 30e52776-55ac-3cb4-8d36-e2910f07e2c3
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 7fe50937s2316.fuhuovps.xyz
-- cipher: aes-256-gcm
-  name: US+Globaltelehost Corp-2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.228
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: JP+Datacamp-5
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CH+Infomaniak Network
-  type: trojan
-  server: 179.237.75.149
-  port: 36029
-  password: yBN5491Fle
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-  skip-cert-verify: true
-- name: CA+Cloudflare-25
-  type: vless
-  server: 104.18.79.242
-  port: 443
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-  udp: true
-  network: ws
-  ws-opts:
-    path: /11290579a72cdb4e
-    headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  tls: true
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  client-fingerprint: chrome
-- name: XX+未知-16
-  type: vmess
-  server: gote.thugiping.com
-  port: 5589
-  uuid: e0e09a65-9868-43de-9265-0af95e8b4dd8
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US+GTHost-7
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.79
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: CA+Cloudflare-26
   type: vless
   server: 162.159.138.122
   port: 2087
@@ -1865,157 +1480,9 @@ proxies:
   servername: hhh-73a.pages.dev
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: US+Kurun Cloud
-  type: trojan
-  server: 154.23.160.126
-  port: 8444
-  password: 7791bb300c8e7840b29e95b062148425
-  udp: true
-  skip-cert-verify: true
-- name: US+Cdnext LAX-2
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: FR+OVH
-  password: freeuser1
-  port: 9251
-  server: fr012.freeconnect.link
-  sni: fr012.freeconnect.link
-  tls: true
-  type: http
-  udp: true
-  username: freeuser1
-  skip-cert-verify: true
-- alterId: 0
-  cipher: auto
-  name: US+GTHost-8
-  network: tcp
-  port: 1270
-  server: 139.64.165.146
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: SG+Datacamp-6
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US+Online Banking Solutions
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    headers:
-      Host: 38.110.1.246
-  skip-cert-verify: true
-- name: IL+013 Netvision Network
-  port: 443
-  server: 62.90.77.30
-  sni: 62.90.77.30
-  tls: true
-  type: http
-  udp: true
-- name: XX+未知-17
-  type: vless
-  server: 155.254.35.151
-  port: 443
-  uuid: 52e7885a-48e3-49cf-9dbc-c6eccffcdb6b
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: feb3ad46
-  servername: dl.google.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: XX+未知-18
-  type: vmess
-  server: 176.53.17.118
-  port: 443
-  uuid: 673a94f7-504e-43cc-8e4e-6c38086e696e
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: free.ertebatgoostar.ir
-- name: XX+未知-19
-  type: vless
-  server: 77.246.104.142
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  client-fingerprint: firefox
-- name: SG+International Hosting Solutions
-  type: trojan
-  server: 194.15.115.199
-  port: 443
-  password: 7d09bcf9-9941-42b0-ba7b-f74de1b7d264
-  udp: true
-  network: ws
-  ws-opts:
-    path: /trojan
-    headers:
-      Host: sg1.xvless.xyz
-  tls: true
-- name: IR+Peyman Ertebetat Poya
-  type: vless
-  server: ser4.plasmoon.ir
-  port: 2070
-  uuid: 01af98a1-d636-45ef-91f7-379392b89d82
-  udp: true
-  tls: true
-  servername: tun2.plasmoon.ir
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: CA+CloudFlare-5
-  type: vless
-  server: 188.114.97.176
-  port: 2096
-  uuid: c08498df-c401-4371-b517-159ccd497137
-  udp: true
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/159ccd497137/cf-direct?ed=2048
-    headers:
-      Host: vota-hp92.kabe-j644wz.workers.dev
-  tls: true
-  servername: vota-hp92.kabe-j644wz.workers.dev
-  client-fingerprint: random
-  skip-cert-verify: true
-- name: CA+CloudFlare-6
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: GB+232web-3
-  type: vmess
-  server: 176.126.194.44
+  server: 178.83.114.80
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2028,400 +1495,56 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: RU+CloudMTS
+- name: CA+Cloudflare-23
   type: vless
-  server: 91.185.83.44
-  port: 443
-  uuid: c720cb74-4c84-4fce-b8ae-637dbaa16199
-  udp: true
-  network: ws
-  ws-opts:
-    path: /service/telemetry/0294da469190/
-    headers:
-      Host: ''
-  tls: true
-  servername: nguyxejonb.rucdncomp.pro
-  client-fingerprint: firefox
-- name: US+AWS EC2-2
-  type: vless
-  server: 18.118.70.147
-  port: 443
-  uuid: 00d1384c-5532-49a5-b993-a5602c788317
-  udp: true
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sgn2pxtfey3iyaytezmttrd81wrakrs5bjgvad1qw9bapq5927cxlybcxzi37lmu
-    headers:
-      Host: ''
-  tls: true
-  servername: aws70-1c23.ir-learn.com
-  client-fingerprint: chrome
-- name: GB+232web-4
-  type: ss
-  server: 176.126.194.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: FR+ONLINE
-  port: 24667
-  server: 62.210.124.132
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-  udp: true
-- name: CA+Cloudflare-27
-  type: vless
-  server: 104.18.17.236
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  server: 104.17.145.145
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: wallweb-4ez.pages.dev
+      Host: mohammad38526.pages.dev
   tls: true
-  servername: wallweb-4ez.pages.dev
-- alterId: 0
-  cipher: auto
-  name: NZ+DataCamp
-  network: tcp
-  port: 1270
-  server: 62.93.164.113
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: CA+Cloudflare-28
-  type: trojan
-  server: 104.17.187.57
-  port: 443
-  password: zhs000666
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-  tls: true
-  sni: 666-4sd.pages.dev
-  client-fingerprint: ios
-- name: KR+Oracle Cloud Infrastructure
-  type: vless
-  server: 152.70.253.44
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  client-fingerprint: firefox
-- name: CA+Cloudflare-29
-  type: vless
-  server: 104.17.156.22
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /Telegram🇨🇳 fp=chrome
-    headers:
-      Host: vp58.cc.cd
-  tls: true
-  servername: vp58.cc.cd
+  servername: mohammad38526.pages.dev
   client-fingerprint: chrome
-- name: FI+Atomidata
-  type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 316b961d2852d759
-  servername: ba59b8x.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: SE+UAB Cherry Servers
-  type: vless
-  server: 84.32.154.60
-  port: 443
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 936ad79fe3e2d65a
-  servername: se.bvps.cloud
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: IT+Datacamp
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: ZA+Microsoft Azure Cloud-2
-  type: ss
-  server: 20.164.205.35
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 0JtCfjPIHnLCzDia
-  udp: true
-- name: KR+KOR VULTR-2
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
+- name: CH+M247
+  password: None
+  port: 9443
+  server: 37.120.213.210
   skip-cert-verify: true
-- name: US+RackNerd
-  type: vless
-  server: 107.172.214.195
-  port: 443
-  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: ''
-  servername: academy.nvidia.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: SE+OVH
-  type: vless
-  server: 64fcdag.nl28.hopnode.icu
-  port: 443
-  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 320cf91358c1
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: b562c58e1a4c8839
-  servername: 64fcdag.nl28.hopnode.icu
-- name: JP+Datacamp-6
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  name: JP+Linode-2
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: TW+VPN Consumer Taipei-4
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 136.176.200.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US+VERIZON
-  type: vless
-  server: b99f90x.es2.hopnode.icu
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: dcbb9788acdda38b
-  servername: b99f90x.es2.hopnode.icu
-  client-fingerprint: firefox
-- name: CA+AWS EC2
-  type: vless
-  server: aws48-a255.ir-learn.com
-  port: 443
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
-  udp: true
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-    headers:
-      Host: ''
-  tls: true
-  servername: aws48-a255.ir-learn.com
-  client-fingerprint: chrome
-- name: HK+BGP Network-2
-  type: vless
-  server: 27.50.48.8
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-  tls: true
-  servername: vless2-8vx.pages.dev
-  client-fingerprint: firefox
-- name: PL+M247
-  port: 443
-  server: 37.120.156.34
-  sub_tag: R002-260618
+  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: CA+Cloudflare-30
+- name: CA+Cloudflare-24
   type: vless
-  server: medium.com
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-  tls: true
-  servername: rayan-007.maxima.dpdns.org
-  client-fingerprint: chrome
-- name: CA+Cloudflare-31
-  type: vless
-  server: 172.64.147.85
-  port: 443
-  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
-  udp: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb-4r0.pages.dev
-  tls: true
-  servername: wallweb-4r0.pages.dev
-  client-fingerprint: chrome
-- name: CA+Cloudflare-32
-  type: vless
-  server: 104.18.46.60
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  tls: true
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  client-fingerprint: chrome
-- name: SG+Soon Keat Neo
-  type: trojan
-  server: 45.129.228.124
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  skip-cert-verify: true
-- name: US+VPN Consumer Chicago
-  type: ss
-  server: 45.129.133.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: GB+Cloudflare
-  type: trojan
-  server: 104.29.124.49
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-  tls: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-- name: HK+BGP Network-3
-  type: vless
-  server: 27.50.49.242
+  server: 104.20.5.134
   port: 8443
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
   udp: true
   network: ws
   ws-opts:
-    path: /
+    path: ?ed=2560
     headers:
-      Host: proxy-1cu.pages.dev
+      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
   tls: true
-  client-fingerprint: qq
-  skip-cert-verify: true
-- name: PL+HZ Na81
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
+  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
   client-fingerprint: chrome
-- name: HK+Hong Kong
-  type: trojan
-  server: 47.242.93.89
-  port: 12012
-  password: '12012'
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: US+Globaltelehost Corp-3
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.121
+  type: ss
   udp: true
   skip-cert-verify: true
-- name: XX+未知-20
+- name: CH+GTHost
   type: vless
-  server: 95.155.131.160
+  server: 178.83.209.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -2432,101 +1555,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: FR+OVH-2
-  type: ss
-  server: 158.173.221.214
-  port: 11001
-  cipher: chacha20-ietf-poly1305
-  password: c58d16e593d44f42
-  udp: true
-  skip-cert-verify: true
-- name: JP+G-Core Labs
-  type: vless
-  server: 85.234.83.253
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  servername: 85.234.83.253
-- name: GB+232web-5
-  type: vmess
-  server: 176.126.194.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: RO+Company 6735a70607zVd5nd
-  type: vless
-  server: 13.141.36.136
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 7b2b1a14a6e0630d
-  servername: fc82dfx.nl8.h1clayd.click
-  client-fingerprint: ios
-- name: US+GTHost-9
-  type: vmess
-  server: 45.43.206.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: xmfhlpy.com
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: XX+未知-21
-  type: vless
-  server: 104.19.150.126
-  port: 2083
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  udp: true
-  network: ws
-  ws-opts:
-    path: /picture/settings/community
-    headers:
-      Host: d39333476.pages.dev
-  tls: true
-  servername: d39333476.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: US+Uscloud
-  type: vmess
-  server: 186.244.208.78
-  port: 30022
-  uuid: b7d93549-0f3f-4af2-9f4d-4340867a23b4
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-- name: RU+Mikaia Iraklii Guramovich
-  type: trojan
-  server: 194.156.99.39
-  port: 443
-  password: xxoo
-  udp: true
-  tls: true
-  client-fingerprint: random
-- name: KR+Oracle Cloud Infrastructure-2
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  skip-cert-verify: true
 - name: HK+Google Cloud
   type: trojan
   server: hk3.wuotanz.xyz
@@ -2541,103 +1569,2127 @@ proxies:
   tls: true
   sni: hk3.wuotanz.xyz
   client-fingerprint: chrome
-- name: US+Cloudflare-9
-  type: trojan
-  server: soskeynets.z6-0hlnubjibwzpa85.workers.dev
-  port: 443
-  password: Telegram_healer_config
-  udp: true
-  network: ws
-  ws-opts:
-    path: /tr/GaQvfFwT5sWgVxHig8YaXjtiuQPZNI?ed=2560
-    headers:
-      Host: ''
-  tls: true
-  sni: 6m1rGyIEclMRx9HeF1.Z6-0hlNUbJIBwZPa85.wOrKerS.DEV
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-- name: CH+Alexhost SRL
-  type: vless
-  server: 185.103.164.69
-  port: 8443
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 81628ceb
-  servername: ch3.skskks.top
-- name: SG+DataCamp-2
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: CA+Cloudflare-33
-  type: vless
-  server: 172.64.229.17
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /Telegram棣冨殮棣冨殾+@VPNine1
-    headers:
-      Host: vp58.cc.cd
-  tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
-- name: DE+Company 6a720107vqqOxI6M
+- name: KR+KOR VULTR-2
   type: ss
-  server: 145.79.177.201
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-  skip-cert-verify: true
-- name: CA+GTHost
-  type: ss
-  server: 178.93.212.171
+  server: 141.164.34.105
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: CH+Green Floid
-  type: vless
-  server: 45.90.59.15
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US+2E Telekomunikasyon LTD. STI
+  network: tcp
   port: 443
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  server: 179.254.94.184
+  servername: www.bing.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+- name: CA+Cloudflare-25
+  type: vless
+  server: 172.66.196.248
+  port: 443
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pmpmppm.pages.dev
+  tls: true
+  servername: pmpmppm.pages.dev
+- name: CH+objx.net
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: NL+CDN77
+  port: 9443
+  server: 149.36.51.161
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: KR+Oracle Cloud Infrastructure-2
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: CA+Cloudflare-26
+  type: vless
+  server: 104.17.158.113
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram馃嚚馃嚦 @VPNine1
+    headers:
+      Host: vp58.cc.cd
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+- name: KR+KORNET
+  type: trojan
+  server: 01a.seoulcityhall.com.ua
+  port: 2051
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  tls: true
+  sni: 45.32.28.232
+  skip-cert-verify: true
+- name: CA+DataCamp
+  password: None
+  port: 9443
+  server: 149.88.98.81
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: DE+noezIplease
+  type: vless
+  server: 5.175.141.15
+  port: 443
+  uuid: 3daa3f9c-9d4b-42bb-8eac-10688e6a1b46
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Nu2VsE5wrioADb0C
+    headers:
+      Host: worker3.kawad96201.workers.dev
+  tls: true
+  servername: worker3.kawad96201.workers.dev
+  client-fingerprint: firefox
+- name: DE+Datacamp-2
+  type: ss
+  server: 217.216.246.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-27
+  type: vless
+  server: 104.17.145.145
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+  tls: true
+  servername: alphefedo7865.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: CA+GTHost-2
+  type: vmess
+  server: 178.93.212.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: IE+Lite Info
+  type: vmess
+  server: 185.204.92.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: HR+Datacamp
+  type: vless
+  server: 82.47.142.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   reality-opts:
     public-key: ''
-    short-id: 19253fae84102271
-  servername: www.cloudflare.com
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-- client-fingerprint: random
+- name: CA+GTHost-3
+  type: ss
+  server: 178.93.212.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: NL+Cloudflare
+  type: vless
+  server: 162.159.160.130
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram馃嚚馃嚦+@VPNine1
+    headers:
+      Host: vp58.cc.cd
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+- name: US+Cloudflare-7
+  type: vless
+  server: 104.16.117.219
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+- name: CA+Cloudflare-28
+  type: vless
+  server: 172.66.151.147
+  port: 443
+  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
+  udp: true
+  network: ws
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: support.zoom.us.vltj.qzz.io
+  tls: true
+  servername: support.zoom.us.vltj.qzz.io
+- name: GB+Datacamp-5
+  type: vless
+  server: 82.110.60.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
-  name: US+GTHost-10
+- name: CA+CloudFlare-2
+  type: vless
+  server: 188.114.98.0
+  port: 2096
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge-fef90023.pages.dev
+  tls: true
+  servername: edge-fef90023.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: US+Datacamp
+  type: vless
+  server: 45.43.192.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: DE+Alibaba.com Singapore E-Commerce Private
+  type: ss
+  server: 8.209.110.41
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: NZ+Datacamp
+  type: vmess
+  server: 151.241.36.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: SE+GTT Communications
+  type: vmess
+  server: 194.45.47.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: JP+CLOUD-NETWORK
+  type: vless
+  server: 176.97.71.18
+  port: 9443
+  uuid: 2751c1f3-0bb6-446e-ab26-e2384980705f
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: b390142456517acc
+  servername: www.amazon.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-29
+  type: vmess
+  server: 172.66.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: true
+- name: HK+BGP Network
+  type: vless
+  server: 27.50.49.242
+  port: 8443
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
+  tls: true
+  client-fingerprint: qq
+  skip-cert-verify: true
+- name: GB+Datacamp-6
+  type: vmess
+  server: 82.110.60.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: HK+Hong Kong Telecommunications
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: US+M247 Ltd Las Vegas-2
+  type: ss
+  server: 185.242.5.50
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: JP+Datacamp-4
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.103.207
+  type: ss
+  udp: true
+  skip-cert-verify: true
+- name: FR+Datacamp
+  type: vless
+  server: 178.92.58.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: US+Cloudflare-8
+  type: vless
+  server: 104.20.5.93
+  port: 443
+  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
+  udp: true
+  network: ws
+  ws-opts:
+    path: /stream/NV_CORE/83cadaa213c5?ed
+    headers:
+      Host: dkt9xnol9qmo.k67412042.workers.dev
+  tls: true
+  servername: dkt9xnol9qmo.k67412042.workers.dev
+  client-fingerprint: chrome
+- name: TW+VPN Consumer Taipei-3
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-30
+  type: vless
+  server: 172.64.150.248
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+  tls: true
+  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+  client-fingerprint: chrome
+- name: IT+Crosslink
+  type: vless
+  server: 185.164.175.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: HK+BGP Network-2
+  type: vless
+  server: 27.50.49.154
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
+  tls: true
+  servername: proxy-34l.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: MD+AlexHost SRL
+  type: vless
+  server: 194.102.104.18
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+  tls: true
+  servername: v9-eim.pages.dev
+- name: CA+Cloudflare-31
+  type: vless
+  server: 172.64.144.240
+  port: 443
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: pmpmppm.pages.dev
+  tls: true
+  servername: pmpmppm.pages.dev
+  client-fingerprint: chrome
+- name: BE+Datacamp-4
+  type: vless
+  server: 82.152.192.176
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK+Datacamp-3
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 76.9.109.7
+  server: 151.247.44.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US+GTHost-10
+  type: vmess
+  server: 45.43.206.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-32
+  type: trojan
+  server: 104.18.35.86
+  port: 8443
+  password: trojan
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: longwanghen.pages.dev
+  tls: true
+  sni: longwanghen.pages.dev
+  skip-cert-verify: true
+- name: US+Level 3
+  type: vless
+  server: 8.35.211.188
+  port: 8443
+  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn-1fj.pages.dev
+  tls: true
+  servername: vpn-1fj.pages.dev
+  client-fingerprint: ios
+  skip-cert-verify: true
+- name: US+Cloudflare-9
+  type: vless
+  server: 104.18.33.12
+  port: 2083
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alireza48596.pages.dev
+  tls: true
+  servername: alireza48596.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: CA+Cloudflare-33
+  type: vless
+  server: 172.67.133.103
+  port: 443
+  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048fp=chrome
+    headers:
+      Host: 789156.xyz
+  tls: true
+  servername: 789156.xyz
+- name: CA+Cloudflare-34
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: '360'
+  skip-cert-verify: true
+- name: NE+CDN
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+- name: JP+SOFTBANK Corp
+  type: vmess
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: www.bing.com
+  skip-cert-verify: true
+- name: FR+Datacamp-2
+  type: ss
+  server: 178.92.58.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP+Datacamp-5
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA+Cloudflare-35
+  type: vless
+  server: 104.19.149.171
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  tls: true
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: IS+GSL Networks Pty
+  type: ss
+  server: 158.173.199.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-36
+  type: vless
+  server: 162.159.153.184
+  port: 443
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
+  tls: true
+  servername: vless2-8vx.pages.dev
+- name: NL+Datacamp-2
+  type: vmess
+  server: 147.90.31.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+GTHost-11
+  type: ss
+  server: 38.114.121.35
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: HK+Datacamp-4
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-37
+  type: vless
+  server: tether.dev
+  port: 443
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+  udp: true
+  network: ws
+  ws-opts:
+    path: /syncfp=chrome
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+  tls: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+- name: CA+Cloudflare-38
+  type: vless
+  server: 104.18.79.242
+  port: 443
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+  udp: true
+  network: ws
+  ws-opts:
+    path: '%2F11290579a72cdb4e'
+    headers:
+      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  tls: true
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  client-fingerprint: chrome
+- name: DE+GTHost-4
+  type: vmess
+  server: 151.242.31.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: KR+OVH-2
+  type: vless
+  server: 5852aax.pl7.fernpath.top
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: c03a3603d7c73b68
+  servername: 5852aax.pl7.fernpath.top
 - name: US+Cloudflare-10
   type: vless
-  server: 104.17.159.33
+  server: 104.16.4.179
+  port: 2053
+  uuid: 0b99b2cb-feb2-4e04-8d19-c3dd63aa2421
+  udp: true
+  network: ws
+  ws-opts:
+    path: /t.me-SubGift
+    headers:
+      Host: subgift-cst.pages.dev
+  tls: true
+  servername: subgift-cst.pages.dev
+  client-fingerprint: firefox
+  skip-cert-verify: true
+- name: IT+Tumpi Networks Srls
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: HK+BGP Network-3
+  type: vless
+  server: 27.50.48.2
+  port: 443
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
+  tls: true
+  servername: vless2-8vx.pages.dev
+- name: JP+Oracle Cloud Infrastructure-2
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: DE+Veltect
+  type: vless
+  server: 154.218.15.1
+  port: 443
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
+  tls: true
+  servername: vless2-8vx.pages.dev
+  client-fingerprint: chrome
+- name: HK+Tencent Cloud Computing
+  type: vless
+  server: 43.159.7.40
+  port: 443
+  uuid: d65700f9-cac0-4178-8464-0e151e8c10ff
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: '8341'
+  servername: media-hkg-relay.appcli.net
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: JP+WANGSU
+  type: vless
+  server: 210.138.37.53
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram馃嚚馃嚦 @VPNine1
+    headers:
+      Host: vp58.cc.cd
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+- name: PE+Datacamp
+  type: ss
+  server: 82.47.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-39
+  type: vless
+  server: 104.18.42.16
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+  tls: true
+  client-fingerprint: chrome
+- name: ES+GTHost
+  type: vless
+  server: 93.177.115.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: US+GTHost-12
+  type: ss
+  server: 167.88.62.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-40
+  type: vless
+  server: kozel.cc.cd
+  port: 443
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  udp: true
+  network: ws
+  ws-opts:
+    path: /118.151.222.66=17317fp=chromefp=chrome
+    headers:
+      Host: kozel.cc.cd
+  tls: true
+  servername: kozel.cc.cd
+  client-fingerprint: chrome
+- name: SG+未知-2
+  type: vmess
+  server: 91.124.168.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-41
+  type: vmess
+  server: 104.18.37.116
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: ''
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: true
+- name: ES+Datacamp
+  type: vmess
+  server: 151.247.78.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+GTHost-4
+  type: ss
+  server: 178.93.212.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: GB+Datacamp-7
+  type: ss
+  server: 82.153.62.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SG+Datacamp-7
+  type: vmess
+  server: 178.83.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+OVH US-3
+  type: vmess
+  server: 40.160.12.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: KR+The Constant Company
+  type: vmess
+  server: 158.247.218.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: NL+Scaleway-2
+  password: freeuser1
+  port: 9251
+  server: nl203.freeconnect.link
+  sni: nl203.freeconnect.link
+  tls: true
+  type: http
+  udp: true
+  username: freeuser1
+  skip-cert-verify: true
+- name: ES+GTHost-2
+  type: vless
+  server: 93.177.115.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: ID+Nusanet
+  type: vless
+  server: 43.229.254.71
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+  tls: true
+  servername: v1n3.11676767.xyz
+- name: JP+Datacamp-6
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: JP+Datacamp-7
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: TW+Chunghwa Telecom-5
+  type: trojan
+  server: a04.taipeicitygovernment.com.ua
+  port: 3462
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  tls: true
+  sni: 45.32.28.232
+  skip-cert-verify: true
+- name: US+objx.net
+  type: ss
+  server: 67.220.74.12
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: KR+Oracle Cloud Infrastructure-3
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  skip-cert-verify: true
+- name: US+Datacamp-2
+  type: vmess
+  server: 45.43.192.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-42
+  type: vless
+  server: 104.20.19.236
+  port: 443
+  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
+  udp: true
+  network: ws
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: tn1r.eu.cc
+  tls: true
+  servername: tn1r.eu.cc
+  client-fingerprint: chrome
+- name: GB+Datacamp-8
+  type: vless
+  server: 82.153.62.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: FR+Datacamp-3
+  type: ss
+  server: 178.92.58.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: CA+GTHost-5
+  network: tcp
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NG+Datacamp
+  type: vmess
+  server: 31.57.98.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: HK+Datacamp-5
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-43
+  type: vless
+  server: 162.159.237.72
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  tls: true
+  servername: xx.jimobenpao.com
+- name: CA+Cloudflare-44
+  type: vless
+  server: 104.19.50.28
+  port: 443
+  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn-1fj.pages.dev
+  tls: true
+  servername: vpn-1fj.pages.dev
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: TW+VPN Consumer Taipei-4
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 136.176.200.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: MX+Madeala Telecom Technology
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.82
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: Tek2x6av
+  skip-cert-verify: true
+- name: ES+GTHost-3
+  type: vless
+  server: 93.177.115.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: SG+Datacamp-8
+  type: vmess
+  server: 178.83.114.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: DK+Webdock.io ApS
+  type: vless
+  server: 193.180.215.69
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+- name: BE+Datacamp-5
+  type: vmess
+  server: 82.152.192.77
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: ES+GTHost-4
+  type: ss
+  server: 93.177.115.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: US+Cdnext LAX
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US+GTHost-13
+  type: vmess
+  server: 173.232.182.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: KR+MOACK
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  server: 203.227.191.97
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+- name: CA+GTHost-6
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: DE+Hetzner Online
+  type: vless
+  server: 83ba93671d.xorvia.ir
+  port: 2091
+  uuid: 152a0c84-82e4-4013-87f0-9389077dcb70
+  udp: true
+  skip-cert-verify: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: GB+232web
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: DE+GTHost-5
+  type: ss
+  server: 151.242.31.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: NP+Customer of IPXO
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-45
+  type: vless
+  server: www.digitalocean.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+- name: US+Level 3-2
+  type: vless
+  server: 8.6.112.86
+  port: 443
+  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
+    headers:
+      Host: 9t94roac1ew8n93sdrq.pages.dev
+  tls: true
+  servername: 9t94roac1ew8n93sdrq.pages.dev
+  client-fingerprint: chrome
+- name: CA+Cloudflare-46
+  type: vless
+  server: 172.64.147.180
+  port: 443
+  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
+  udp: true
+  network: ws
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: vltj.qzz.io
+  tls: true
+  servername: vltj.qzz.io
+  client-fingerprint: chrome
+- name: TW+NOT TFN
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  sni: speedtest.tinkoff.ru
+  type: hysteria2
+- name: US+Cloudflare-11
+  type: trojan
+  server: 104.16.48.39
+  port: 443
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: musetest.pages.dev
+  tls: true
+  sni: musetest.pages.dev
+  client-fingerprint: chrome
+- name: CA+Cloudflare-47
+  type: vless
+  server: 162.159.128.248
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uk.safebridge.ir
+  tls: true
+  servername: uk.safebridge.ir
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: GB+Datacamp-9
+  type: vmess
+  server: 82.153.62.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: JP+Alibaba.com Singapore E-Commerce Private
+  type: ss
+  server: 8.209.197.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  skip-cert-verify: true
+- name: JP+Greencloud
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: 443
+  server: 185.184.223.135
+  sni: 185.184.223.135
+  type: hysteria2
+- name: TW+Chunghwa Telecom-6
+  type: vmess
+  server: terutrrj.ghmkdty.top
+  port: 443
+  uuid: 42a7cb20-e771-442c-b04e-70bb079d780e
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: terutrrj.ghmkdty.top
+  tls: true
+  servername: terutrrj.ghmkdty.top
+- name: US+Cloudflare-12
+  type: trojan
+  server: 104.18.24.136
+  port: 443
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: musetest.pages.dev
+  tls: true
+  sni: musetest.pages.dev
+  client-fingerprint: chrome
+- name: TW+Chunghwa Telecom-7
+  type: vmess
+  server: 654168416355441.d6f54hd1j.cc
+  port: 443
+  uuid: ecdc303d-bcbf-4129-bc02-dd67703f7081
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 654168416355441.d6f54hd1j.cc
+  tls: true
+  servername: 654168416355441.d6f54hd1j.cc
+- name: GB+GTHost-2
+  type: ss
+  server: 38.114.120.4
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: MY+DataCamp
+  password: None
+  port: 9443
+  server: 152.233.3.14
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: HK+Sakura International Investment
+  type: vless
+  server: 152.175.6.229
+  port: 31884
+  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  udp: true
+  tls: true
+  servername: hk010.zestapp778.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: US+Cloudflare-13
+  type: trojan
+  server: 104.16.22.82
+  port: 443
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: musetest.pages.dev
+  tls: true
+  sni: musetest.pages.dev
+  client-fingerprint: chrome
+- name: MX+Mutanet
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: US+GTHost-14
+  type: vmess
+  server: 173.232.182.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: GB+232web-2
+  type: ss
+  server: 176.126.192.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: TW+Google Cloud
+  type: trojan
+  server: tw.wuotanz.xyz
+  port: 443
+  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  tls: true
+  sni: tw.wuotanz.xyz
+  client-fingerprint: chrome
+- name: DE+GTT Americas
+  type: ss
+  server: 64.204.147.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-48
+  type: vless
+  server: k9-85j.pages.dev
+  port: 443
+  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: k9-85j.pages.dev
+  tls: true
+  servername: k9-85j.pages.dev
+- name: CA+Fastly
+  type: vless
+  server: cdn.jsdelivr.net
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+- name: US+Cloudflare-14
+  type: vless
+  server: 172.64.147.44
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  tls: true
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: US+GTHost-15
+  type: vmess
+  server: 167.17.69.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: SG+Contabo Asia Private
+  port: 443
+  server: 154.26.138.253
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: FR+GTHost
+  type: ss
+  server: 38.109.228.210
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: GB+Cdn77 LON
+  port: 443
+  server: 212.102.63.31
+  tls: true
+  type: http
+  udp: true
+- name: SG+DigitalOcean
+  type: ss
+  server: 68.183.227.4
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-49
+  type: vless
+  server: 104.16.240.177
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: FR+AWS CloudFront
+  type: vless
+  server: 3.164.156.127
+  port: 443
+  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d1afk2ndm8pox3.cloudfront.net
+  tls: true
+  servername: d1afk2ndm8pox3.cloudfront.net
+  client-fingerprint: chrome
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: IE+Lite Info-2
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.204.92.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: HK+TAI Guang Medicines
+  type: vless
+  server: 103.180.20.108
+  port: 8443
+  uuid: c1c04450-bf71-4049-ad0c-9cf6d94d9f1f
+  udp: true
+  network: ws
+  ws-opts:
+    path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
+    headers:
+      Host: ty986gfazs.cainiaohub.xyz
+  tls: true
+  servername: ty986gfazs.cainiaohub.xyz
+  skip-cert-verify: true
+- name: JP+Alibaba.com Singapore E-Commerce Private-2
+  type: ss
+  server: 8.209.249.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  skip-cert-verify: true
+- name: US+Lite Info-3
+  type: vless
+  server: 185.215.133.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: HK+BGP Network-4
+  type: vless
+  server: 27.50.48.13
+  port: 443
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  udp: true
+  network: ws
+  ws-opts:
+    path: /fp=firefox
+    headers:
+      Host: vless2-8vx.pages.dev
+  tls: true
+  servername: vless2-8vx.pages.dev
+- name: CA+Cloudflare-50
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+- name: IT+Tumpi Networks Srls-2
+  type: vless
+  server: 202.50.253.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-51
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US+GTHost-16
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.114.121.53
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA+Cloudflare-52
+  type: vless
+  server: 104.17.145.138
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram馃嚚馃嚦 fp=chrome
+    headers:
+      Host: vp58.cc.cd
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+- name: IT+Crosslink-2
+  type: vless
+  server: 185.164.175.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: US+Cloudflare-15
+  type: trojan
+  server: 104.18.32.188
+  port: 443
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: musetest.pages.dev
+  tls: true
+  sni: musetest.pages.dev
+  client-fingerprint: chrome
+- name: TW+VPN Consumer Taipei-5
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: US+GTHost-17
+  type: vmess
+  server: 45.43.206.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: SE+Datacamp-3
+  type: ss
+  server: 151.247.88.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: JP+Alibaba.com Singapore E-Commerce Private-3
+  password: '123456'
+  port: 5555
+  server: 8.209.249.205
+  type: ss
+  udp: true
+  skip-cert-verify: true
+- name: GB+232web-3
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: AT+M247 Vienna
+  password: None
+  port: 443
+  server: 146.70.244.18
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: JP+Datacamp-8
+  type: ss
+  server: 82.47.148.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SG+DigitalOcean-2
+  type: ss
+  server: 68.183.227.236
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+  skip-cert-verify: true
+- name: GB+Datacamp-10
+  type: vmess
+  server: 82.153.62.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: SG+Datacamp-9
+  type: vmess
+  server: 178.83.114.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+GTHost-18
+  type: ss
+  server: 216.122.186.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: IL+NET
+  type: vless
+  server: 109.66.98.170
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: 3fa7061ba75a8305
+  servername: 6bab49t.pl4.fernpath.top
+  client-fingerprint: firefox
+- alterId: 0
+  cipher: auto
+  name: US+DataCamp
+  network: tcp
+  port: 1270
+  server: 95.173.217.122
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NZ+Datacamp-2
+  type: vmess
+  server: 151.241.36.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA+Cloudflare-53
+  type: vless
+  server: 104.21.73.135
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+  tls: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  client-fingerprint: ios
+- name: FI+Hetzner
+  type: ss
+  server: fnq1.sublinkplas.ir
+  port: 53731
+  cipher: chacha20-ietf-poly1305
+  password: paoobOsUI2-rafvdoq97-_ba2uJKLtpJ
+  udp: true
+  skip-cert-verify: true
+- name: NL+Scaleway-3
+  password: freeuser1
+  port: 9251
+  server: nl209.freeconnect.link
+  sni: nl209.freeconnect.link
+  tls: true
+  type: http
+  udp: true
+  username: freeuser1
+  skip-cert-verify: true
+- name: JP+JAPAN
+  type: trojan
+  server: ench-snet-app.w-ctrip.cn
+  port: 45502
+  password: b17e9b52db9623bd6c16eea3d7adb5b3
+  udp: true
+  skip-cert-verify: true
+- name: CA+CloudFlare-3
+  type: vless
+  server: 188.114.97.6
+  port: 2053
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: levikoconfig.levikogjgfdd.ir
+  tls: true
+  servername: levikoconfig.levikogjgfdd.ir
+  client-fingerprint: edge
+  skip-cert-verify: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: HK+Datacamp-6
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA+Cloudflare-54
+  type: vmess
+  server: vipccc.cc
+  port: 443
+  uuid: 5bead32f-a987-4f57-b1a8-6698778facda
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ray_proxy
+    headers:
+      Host: vipccc.cc
+  tls: true
+  servername: vipccc.cc
+- name: TW+Chunghwa Telecom-8
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  udp: true
+  skip-cert-verify: true
+- name: SG+DataCamp
+  password: None
+  port: 9443
+  server: 152.233.9.239
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: HK+Sakura Network-2
+  type: vless
+  server: a1.xtssc.top
+  port: 34110
+  uuid: 341f5efa-70a1-4390-b3a5-9de157367a9d
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: 050ba63bfc13
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-55
+  type: vless
+  server: 104.17.148.35
   port: 2083
   uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
   udp: true
@@ -2650,625 +3702,382 @@ proxies:
   servername: edge.yzkvm.top
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: SK+Cdnext BRA
+- name: CA+GTHost-7
   type: vmess
-  server: 217.79.119.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US+Globaltelehost Corp-3
-  type: ss
-  server: 38.64.138.246
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: US+Cdnext LAX-3
-  password: ''
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US+M247 Ltd Las Vegas
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 79.110.53.18
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: IT+Aruba S.p.A.
-  type: vless
-  server: 94.177.160.180
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  tls: true
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  client-fingerprint: chrome
-- name: EG+LightNode-EG
-  type: ss
-  server: 38.54.59.180
-  port: 990
-  cipher: chacha20-ietf-poly1305
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-34
-  type: vless
-  server: 172.66.47.45
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  udp: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wk1.f1w.de5.net
-  tls: true
-  servername: wk1.f1w.de5.net
-  client-fingerprint: edge
-  skip-cert-verify: true
-- name: US+GTHost-11
-  type: ss
-  server: 169.197.141.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-35
-  type: vmess
-  server: 162.159.140.245
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  tls: true
-  skip-cert-verify: true
-- name: DE+GHOSTNET
-  type: vless
-  server: 94.103.168.210
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  servername: yutrtgb.localip.ir
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: US+Cloudflare-11
-  type: trojan
-  server: 104.18.75.194
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-  tls: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-- name: XX+未知-22
-  type: vmess
-  server: 203.30.190.191
-  port: 443
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: ''
-  tls: true
-  servername: oplg1.zhujicn2.com
-- cipher: aes-256-gcm
-  name: XX+未知-23
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.86.135.99
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: LK+GSL Networks Pty
-  type: vmess
-  server: 95.134.118.15
+  server: 178.93.212.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  ws-opts:
-    headers:
-      Host: xmfhlpy.com
+  network: raw
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: MY+Oracle Corporation
-  type: vless
-  server: 149.118.145.15
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: SG+Cyberjet
+  network: tcp
   port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- name: CA+Cloudflare-56
+  type: vless
+  server: 104.21.6.186
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: edge
+- name: CA+Cloudflare-57
+  type: vless
+  server: 172.64.149.65
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  tls: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  client-fingerprint: chrome
+- name: CA+GLOBALTELEHOST Corp
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: /?telegram---planb_net---planb_net---planb_net---planb_net
+  skip-cert-verify: true
+- name: US+Cloudflare-16
+  type: vless
+  server: 104.18.42.53
+  port: 2083
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+      Host: alireza48596.pages.dev
   tls: true
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  servername: alireza48596.pages.dev
   client-fingerprint: chrome
-- name: CA+Cloudflare-36
-  type: vless
-  server: www.codex2api.com
+  skip-cert-verify: true
+- name: HK+Sun Network-3
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  uuid: 30e52776-55ac-3cb4-8d36-e2910f07e2c3
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 7fe50937s2316.fuhuovps.xyz
-- name: DE+VPN Consumer Frankfurt am Main
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: US+Oneprovider.com
+  server: 202.146.222.54
+  sni: maps.google.com
+  type: hysteria2
+- name: US+GTHost-19
   type: ss
-  server: 109.104.152.74
+  server: 68.67.199.153
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: TW+Chunghwa Telecom-2
-  type: vmess
-  server: 24864168545164.d6f54hd1j.cc
+- cipher: 2022-blake3-chacha20-poly1305
+  name: GB+AWS EC2
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   port: 443
-  uuid: ecdc303d-bcbf-4129-bc02-dd67703f7081
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 24864168545164.d6f54hd1j.cc
-  tls: true
-  servername: 24864168545164.d6f54hd1j.cc
-- name: SC+RAPIDSEEDBOX
-  type: vless
-  server: 45.130.125.0
-  port: 443
-  uuid: 75dd6c7d-b5a2-44f3-843c-812facb22c5e
-  udp: true
-  network: ws
-  ws-opts:
-    path: /sg-melbi
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-  tls: true
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-- name: CH+Barilink
+  server: 18.135.28.130
   type: ss
-  server: 23.166.88.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  skip-cert-verify: true
-- name: XX+未知-24
+- name: NL+Webzilla
   type: vless
-  server: 8.39.125.224
-  port: 8443
+  server: 188.164.248.250
+  port: 2053
   uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
   udp: true
   network: ws
   ws-opts:
-    path: /file
+    path: /mobile/link
     headers:
       Host: d39333476.pages.dev
   tls: true
   servername: d39333476.pages.dev
-  client-fingerprint: chrome
   skip-cert-verify: true
-- name: CA+Cloudflare-37
+- name: US+Datacamp-3
   type: vless
-  server: 172.67.71.122
-  port: 2087
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  server: 178.83.96.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-  tls: true
-  servername: c7dabe95.proxy-978.pages.dev
-  skip-cert-verify: true
-- name: US+Thomson Reuters U.S.
-  type: vless
-  server: 155.46.167.30
-  port: 8880
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vms.lifetime50.workers.dev
-  skip-cert-verify: true
-- name: XX+未知-25
-  type: vless
-  server: 195.206.235.200
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
   tls: true
   reality-opts:
     public-key: ''
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: TW+Chunghwa Telecom-3
-  type: trojan
-  server: zephyr-tw2.bpca2026.top
-  port: 443
-  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-  udp: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zephyr-tw2.bpca2026.top
-- name: US+EGIHosting
-  type: vless
-  server: 45.38.23.6
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  tls: true
-  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  client-fingerprint: chrome
-- name: RU+Yandex.Cloud
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 0bc83c12-9597-4fee-bf09-5496ba584768
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cdn4.cpp-cloud.online
-  client-fingerprint: chrome
-- name: JP+AWS EC2
-  type: vless
-  server: 13.231.172.130
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v9-eim.pages.dev
-  tls: true
-  servername: v9-eim.pages.dev
-- name: KR+KOR VULTR-3
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: PT+Euronodes
-  type: trojan
-  server: 194.9.62.42
-  port: 8443
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: likejennie.pages.dev
-  tls: true
-  sni: likejennie.pages.dev
-  client-fingerprint: firefox
-  skip-cert-verify: true
-- name: HK+Datacamp-3
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: XX+未知-26
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 167.88.61.143
   servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: NP+Customer of IPXO
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: US+Globaltelehost Corp-4
-  type: ss
-  server: 38.128.66.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
-  name: SG+Datacamp-9
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 149.88.106.72
-  servername: cloudflare.com
-  tls: true
+- name: FR+OVH-4
   type: vless
-  udp: true
+  server: 46.105.222.153
+  port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: TW+Chunghwa Telecom-4
-  type: ss
-  server: R3MRCG00129437X.cybervena.com
-  port: 50099
-  cipher: chacha20-ietf-poly1305
-  password: b1ae0fce-9340-4f2e-882d-fdb2218e2e2b
   udp: true
-  skip-cert-verify: true
-- name: NL+Cdn77 AMS
-  password: 'null'
-  port: 9002
-  server: 84.17.47.124
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: GB+Datacamp-11
+  port: 9443
+  server: 84.233.178.33
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: GB+Datacamp
+- name: FR+OVH-5
   type: ss
-  server: 82.153.233.63
+  server: 46.105.222.157
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: JP+Datacamp-7
+- name: US+Datacamp-4
   type: vmess
-  server: 82.47.148.17
-  port: 1270
+  server: 45.43.192.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: SG+Datacamp-10
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.114.79
-  servername: cloudflare.com
-  tls: true
+- name: CA+Cloudflare-58
   type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: CA+Cloudflare-38
-  type: vless
-  server: 104.17.169.7
-  port: 2096
+  server: 104.16.205.122
+  port: 2087
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: alphefedo7865.pages.dev
+      Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
   tls: true
-  servername: alphefedo7865.pages.dev
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: HK+BGP Network-4
+- name: GB+Datacamp-12
   type: vless
-  server: 27.50.48.13
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-  tls: true
-  servername: vless2-8vx.pages.dev
-- name: VN+Vinasite Viet NAM Company
-  type: vless
-  server: node1.csnety.com
-  port: 17009
-  uuid: 689c6e4f-8974-4fdb-8a35-cf2959277448
+  server: 82.153.233.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   reality-opts:
     public-key: ''
-    short-id: c832c0
-  servername: v1-dy.ixigua.com
-  client-fingerprint: chrome
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
-- name: XX+未知-27
-  type: vless
-  server: 89.125.200.144
-  port: 2053
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v9-eim.pages.dev
-  tls: true
-  servername: v9-eim.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: CA+Cloudflare-39
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammad38526.pages.dev
-  tls: true
-  servername: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: KR+Oracle Cloud Infrastructure-3
-  type: vmess
-  server: 146.56.112.110
-  port: 8888
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-  alterId: 0
-  cipher: auto
+- name: SG+未知-3
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   skip-cert-verify: true
-- name: CA+Cloudflare-40
+- name: US+CloudFlare
   type: vless
-  server: 172.64.154.211
+  server: 188.114.99.0
   port: 8443
   uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
   udp: true
   network: ws
   ws-opts:
-    path: ?ed=2560
+    path: /?ed=2560
     headers:
       Host: dry-snow-82af.xncncnxnnsnz.workers.dev
   tls: true
   servername: dry-snow-82af.xncncnxnnsnz.workers.dev
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: CR+TerraTransit
-  type: ss
-  server: 145.14.131.37
-  port: 990
-  cipher: chacha20-ietf-poly1305
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-41
+- name: SG+Oracle Cloud Infrastructure-2
   type: vless
-  server: 104.27.97.42
-  port: 2087
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-  tls: true
-  servername: xstack.mahanfixe.workers.dev
-  skip-cert-verify: true
-- name: US+Cloudflare-12
-  type: vless
-  server: 104.17.47.58
+  server: 161.118.250.135
   port: 443
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
   udp: true
   network: ws
   ws-opts:
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
+    path: /Telegram🇨🇳 @VPNine1
     headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
+      Host: vp58.cc.cd
   tls: true
-  servername: 9t94roac1ew8n93sdrq.pages.dev
+  servername: vp58.cc.cd
   client-fingerprint: chrome
+- cipher: 2022-blake3-chacha20-poly1305
+  name: GB+AWS EC2-2
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.170.86.246
+  type: ss
+  udp: true
+- name: DE+GTHost-6
+  type: vless
+  server: 151.242.31.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: raw
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: GB+232web-4
+  type: vmess
+  server: 176.126.194.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: ES+Datacamp-2
+  type: vmess
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+CloudFlare-2
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: SE+xorek.cloud International
+  type: vless
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: ''
+  servername: pl.galacticworld.online
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: AU+AWS EC2
+  type: vless
+  server: 54.253.246.242
+  port: 8443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+  tls: true
+  servername: v9-eim.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: CA+Cloudflare-59
+  type: vless
+  server: 172.64.150.18
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: US+GLOBALTELEHOST Corp
+  type: ss
+  server: 172.111.38.114
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: JP+Alibaba.com Singapore E-Commerce Private-4
+  type: ss
+  server: 8.216.10.204
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  skip-cert-verify: true
+- name: HK+Datacamp-7
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: DE+GTHost-7
+  type: vmess
+  server: 151.242.31.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
 - name: KR+Oracle Cloud Infrastructure-4
   type: vmess
   server: 132.145.80.230
@@ -3283,237 +4092,6 @@ proxies:
     headers:
       Host: ''
   skip-cert-verify: true
-- name: US+Cloudflare-13
-  type: trojan
-  server: 104.17.30.86
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-  tls: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-- name: GB+Datacamp-2
-  type: vmess
-  server: 82.110.60.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CA+CloudFlare-7
-  type: trojan
-  server: 188.114.96.3
-  port: 2096
-  password: vP!XvZBNdw.e*ddSgmH!
-  udp: true
-  network: ws
-  ws-opts:
-    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
-    headers:
-      Host: ''
-  tls: true
-  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-- name: US+Datacamp-3
-  type: vmess
-  server: 104.247.222.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: FR+GLOBALTELEHOST Corp
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: GB+Next Global Services
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.9
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: IT+HIVELOCITY
-  type: vless
-  server: f490dex.de3.brisbyne.shop
-  port: 443
-  uuid: 1b60a0a8-1e24-491e-9445-038a790721af
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: de8b464584975fbc
-  servername: f490dex.de3.brisbyne.shop
-  client-fingerprint: firefox
-- name: US+Cloudflare-14
-  type: vless
-  server: 172.66.44.95
-  port: 443
-  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
-  udp: true
-  network: ws
-  ws-opts:
-    path: /video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlABw1LWFAbAwBXTVcAVxIbEhJCRxZDWR4AUV0Z
-    headers:
-      Host: web-k3f9x2.pages.dev
-  tls: true
-  servername: web-k3f9x2.pages.dev
-  client-fingerprint: chrome
-- name: TW+Chunghwa Telecom-5
-  type: vless
-  server: 59.125.69.23
-  port: 443
-  uuid: c1c04450-bf71-4049-ad0c-9cf6d94d9f1f
-  udp: true
-  network: ws
-  ws-opts:
-    path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
-    headers:
-      Host: ty986gfazs.cainiaohub.xyz
-  tls: true
-  servername: ty986gfazs.cainiaohub.xyz
-- name: CA+Cloudflare-42
-  type: vless
-  server: 162.159.135.234
-  port: 2053
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  network: ws
-  ws-opts:
-    path: /videos/forum
-    headers:
-      Host: vp11.1145678.xyz
-  tls: true
-  servername: vp11.1145678.xyz
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: US+Cloudflare-15
-  type: vless
-  server: 104.19.17.55
-  port: 2096
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  tls: true
-  servername: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: FR+OVH-3
-  password: freeuser1
-  port: 9251
-  server: fr007.freeconnect.link
-  tls: true
-  type: http
-  username: freeuser1
-  udp: true
-  sni: fr007.freeconnect.link
-  skip-cert-verify: true
-- name: CW+Cloudflare London
-  type: vless
-  server: 62.72.166.255
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
-  udp: true
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/548f3d923efa/loc-0
-    headers:
-      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
-  tls: true
-  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
-- name: CA+CloudFlare-8
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  udp: true
-  network: ws
-  ws-opts:
-    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: XX+未知-28
-  type: vless
-  server: static.83.193.233.167.clients.your-server.de
-  port: 443
-  uuid: b6f2f614-c456-489d-9560-c58f0e2c07cb
-  udp: true
-  tls: true
-  servername: static.134.207.31.2.clients.your-server.de
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- alterId: 0
-  cipher: auto
-  name: US+Datacamp-4
-  network: tcp
-  port: 1270
-  server: 40.27.216.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: AU+Streamline Servers
-  port: 443
-  server: 103.62.50.130
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: XX+未知-29
-  type: vless
-  server: 104.16.174.81
-  port: 8443
-  uuid: 2fad05d3-9fab-45a0-addc-3fc229673c5e
-  udp: true
-  network: xhttp
-  tls: true
-  servername: dl1.rahetejarat.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: JP+Datacamp-8
-  type: ss
-  server: 149.88.103.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: US+GTHost-12
-  type: ss
-  server: 173.232.182.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
 - name: HK+Yuusei
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
@@ -3522,174 +4100,171 @@ proxies:
   username: socks
   udp: true
   skip-cert-verify: true
-- name: GB+AWS EC2-2
-  type: vless
-  server: 18.171.30.134
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  skip-cert-verify: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: SG+Datacamp-11
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 149.88.107.35
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: GB+Europhase UK
-  password: freeuser1
-  port: 9251
-  server: ma1-gb.freeconnect.link
-  sni: ma1-gb.freeconnect.link
-  tls: true
-  type: http
-  udp: true
-  username: freeuser1
-  skip-cert-verify: true
-- name: US+GTHost-13
-  type: trojan
-  server: 170.101.101.53
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  tls: true
-  sni: www.explorecreativejobsandenhanceyourcareerportfolio.com
-- name: XX+未知-30
-  type: ss
-  server: 18.135.28.130
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: CA+Cloudflare-43
-  type: vless
-  server: 172.66.169.34
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  udp: true
+- alterId: 0
+  cipher: auto
+  name: JP+Oracle Cloud Infrastructure-3
   network: ws
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-  tls: true
-  servername: tn1r.eu.cc
-- name: HK+Hong Kong Lightlayer Technology
+  port: 8880
+  server: 161.33.20.255
   type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  udp: true
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  skip-cert-verify: true
+- name: FR+OVH-6
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  skip-cert-verify: true
-- name: NZ+NZ Ministry of Education
-  type: vless
-  server: 202.37.33.80
-  port: 443
-  uuid: 5aafc2be-9348-4dec-b896-f4a91253bbca
-  udp: true
-  network: ws
-  ws-opts:
-    path: /id-tksi/?TELEGRAM-leviconfigs_leviconfigs?ed=512
-    headers:
-      Host: support.zoom.us.yxls.eu.cc
   tls: true
-  servername: support.zoom.us.yxls.eu.cc
-- name: SG+EDIS
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US+GTHost-20
   type: vless
-  server: 134.255.211.36
-  port: 443
-  uuid: c5f59ef3-9540-49fa-bd1e-c6c2f79df49a
+  server: 68.67.199.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   reality-opts:
     public-key: ''
-    short-id: 2e96bf6afa823abb
-  servername: sg-sin.probe.geomyip.com
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: JP+JAPAN-2
+  type: trojan
+  server: ench-snet-app.w-ctrip.cn
+  port: 47966
+  password: b17e9b52db9623bd6c16eea3d7adb5b3
+  udp: true
+  skip-cert-verify: true
+- name: CA+Cloudflare-60
+  type: vless
+  server: 104.17.119.115
+  port: 443
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  network: ws
+  ws-opts:
+    path: /movie/shop
+    headers:
+      Host: d39333476.pages.dev
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+- name: JP+Oracle Cloud Infrastructure-4
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com,jp,jp
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: US+GTHost-21
+  network: tcp
+  port: 11371
+  server: 216.122.186.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: IT+Crosslink-3
+  type: vless
+  server: 185.164.175.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: US+Cloudflare-16
+- name: US+GTHost-22
+  type: ss
+  server: 45.43.206.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: NL+Webzilla-2
   type: vless
-  server: 104.18.35.41
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  server: 188.164.248.169
+  port: 443
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
   udp: true
   network: ws
   ws-opts:
-    path: /
+    path: /dh
     headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+      Host: d39333476.pages.dev
   tls: true
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  servername: d39333476.pages.dev
   client-fingerprint: chrome
-  skip-cert-verify: true
-- name: CA+Cloudflare-44
-  type: vless
-  server: 172.64.153.205
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: CA+Cloudflare-45
+- name: LK+GSL Networks Pty
   type: vmess
-  server: 104.21.57.84
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: CA+Cloudflare-46
+- name: FR+OVH-7
   type: vless
-  server: columbia.edu
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  server: 46.105.222.153
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-61
+  type: vless
+  server: 104.26.13.140
+  port: 8443
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: wallweb-4ez.pages.dev
+      Host: c7dabe95.proxy-978.pages.dev
   tls: true
-  servername: wallweb-4ez.pages.dev
-- cipher: aes-256-gcm
-  name: PH+VPN Consumer Manila
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.119.143.11
-  type: ss
-  udp: true
+  servername: c7dabe95.proxy-978.pages.dev
+  client-fingerprint: ios
   skip-cert-verify: true
-- name: KR+Oracle Cloud Infrastructure-5
+- name: HK+BGP Network-5
   type: vless
-  server: 193.122.119.241
+  server: 27.50.48.8
+  port: 443
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
+  tls: true
+  servername: vless2-8vx.pages.dev
+  client-fingerprint: firefox
+- name: JP+AWS EC2
+  type: vless
+  server: 13.231.172.130
   port: 443
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
@@ -3700,38 +4275,113 @@ proxies:
       Host: v9-eim.pages.dev
   tls: true
   servername: v9-eim.pages.dev
-  client-fingerprint: chrome
-- name: HR+Datacamp
-  port: 443
-  server: 154.47.29.161
-  sub_tag: R002-260618
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: SG+Datacamp-10
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.88.106.76
+  servername: cloudflare.com
   tls: true
-  type: http
-  udp: true
-- name: CA+Cloudflare-47
   type: vless
-  server: 162.159.138.210
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: DE+GTT Americas-2
+  type: vless
+  server: 64.204.147.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
   tls: true
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-  skip-cert-verify: true
-- name: AU+G-Core Labs-2
-  type: trojan
-  server: glad-mallard.otter826.click
-  port: 443
-  password: UX82473651
+  flow: xtls-rprx-vision
+- name: CH+GTHost-2
+  type: ss
+  server: 178.83.209.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: HK+Datacamp-4
+  skip-cert-verify: true
+- name: KR+KOR VULTR-3
+  type: vless
+  server: 141.164.34.105
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: IN+GSL Networks Pty
   type: vmess
-  server: 151.247.44.15
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: JP+Datacamp-9
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: HK+Dreamfii HK
+  network: grpc
+  port: 2083
+  server: 179.69.116.216
+  type: vless
+  udp: true
+  uuid: f49f19c4-2c6c-42c7-8e28-89110daf3198
+  skip-cert-verify: true
+- name: ES+Datacamp-3
+  type: vmess
+  server: 151.247.78.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: UA+Datacamp
+  type: vmess
+  server: 178.94.237.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: SG+Datacamp-11
+  type: vmess
+  server: 178.83.114.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -3740,38 +4390,190 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: XX+未知-31
+- name: CA+Cloudflare-62
   type: vless
-  server: 103.27.157.212
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  server: 162.159.236.202
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   udp: true
-  network: xhttp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: iok990.pages.dev
   tls: true
-  servername: de1.relaysurf.icu
-  client-fingerprint: firefox
-  skip-cert-verify: true
-- name: XX+未知-32
-  type: vless
-  server: us1.relaysurf.icu
-  port: 8443
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  udp: true
-  network: xhttp
-  tls: true
-  servername: us1.relaysurf.icu
+  servername: iok990.pages.dev
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: JP+Alibaba.com Singapore E-Commerce Private-4
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
+- name: SG+Datacamp-12
+  type: ss
+  server: 149.88.106.83
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
   skip-cert-verify: true
-  sni: off,jp,jp
-  type: hysteria2
-- name: CA+Cloudflare-48
+- name: CA+Cloudflare-63
+  type: trojan
+  server: russia.com
+  port: 443
+  password: bpb-trojan
+  udp: true
+  network: ws
+  ws-opts:
+    path: /tr?ed=2560
+    headers:
+      Host: ''
+  tls: true
+  sni: kargar001.pages.dev
+  client-fingerprint: chrome
+  alpn:
+  - h3
+- name: HK+Datacamp-8
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: SE+Oracle Cloud Infrastructure
   type: vless
-  server: ct.090227.xyz
+  server: 129.151.198.3
+  port: 8443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+  tls: true
+  servername: alphefedo7865.pages.dev
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: US+NetLab
+  network: ws
+  port: 57447
+  server: 38.244.32.211
+  type: vmess
+  udp: true
+  uuid: fbb697c2-6466-4b1d-bb7b-a4a77315ed13
+  skip-cert-verify: true
+- name: VG+"It Saport"
+  type: vless
+  server: 45.142.120.54
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram🇨🇳 @VPNine1
+    headers:
+      Host: vp58.cc.cd
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+- name: IE+Microsoft Azure Cloud
+  type: ss
+  server: 20.166.62.71
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: UKrAduaWojfwd8rT
+  udp: true
+- name: FR+Datacamp-4
+  type: ss
+  server: 178.92.58.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: US+Cloudflare-17
+  type: vless
+  server: 104.17.159.33
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
+  tls: true
+  servername: edge.yzkvm.top
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: NG+Datacamp-2
+  type: vless
+  server: 31.57.98.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: CA+Cloudflare-64
+  type: vless
+  server: 172.64.229.17
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram棣冨殮棣冨殾+@VPNine1
+    headers:
+      Host: vp58.cc.cd
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+- name: SG+Datacamp-13
+  type: vless
+  server: 178.83.114.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ''
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: ZA+Microsoft Azure Cloud
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: CA+Cloudflare-65
+  type: vless
+  server: 162.159.158.100
+  port: 443
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 1-5l3.pages.dev
+  tls: true
+  servername: 1-5l3.pages.dev
+  client-fingerprint: chrome
+- name: US+Cloudflare-18
+  type: vless
+  server: 104.18.45.170
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3783,254 +4585,21 @@ proxies:
   tls: true
   servername: xx.jimobenpao.com
   client-fingerprint: chrome
-- name: NL+Webzilla
-  type: vless
-  server: 188.164.248.48
-  port: 2083
-  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: helloapps.cc.cd
-  tls: true
-  servername: helloapps.cc.cd
-  client-fingerprint: edge
-  skip-cert-verify: true
-- name: US+Ipxo
-  type: trojan
-  server: 157.254.38.210
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  skip-cert-verify: true
-- name: SG+Datacamp-12
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
+- alterId: 0
   cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 149.88.23.202
-  skip-cert-verify: true
-- name: CA+Cloudflare-49
-  type: vless
-  server: fu.baiproxy.us.ci
-  port: 2087
-  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: fu.baiproxy.us.ci
-  tls: true
-  servername: fu.baiproxy.us.ci
-  client-fingerprint: qq
-  skip-cert-verify: true
-- name: CA+Cloudflare-50
-  type: trojan
-  server: 172.64.147.129
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-  tls: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-- name: XX+未知-33
-  type: vless
-  server: 103.246.248.8
-  port: 443
-  uuid: 34d1d7e5-cbc2-4806-9ffb-4a31b8e2af26
-  udp: true
-  tls: true
-  servername: pl.edgyeft.uk
-  client-fingerprint: chrome
-- name: SG+Datacamp-13
-  type: vmess
-  server: 178.83.114.42
+  name: CA+GTHost-8
+  network: raw
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-  tls: true
+  server: 178.93.212.159
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: CA+GTHost-2
-  type: vless
-  server: 178.93.212.169
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
   tls: true
-  reality-opts:
-    public-key: ''
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: CA+Cloudflare-51
-  type: vless
-  server: 104.18.26.217
-  port: 443
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  udp: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb6.pages.dev
-  tls: true
-  servername: wallweb6.pages.dev
-- name: US+Cloudflare-17
-  type: vless
-  server: 104.18.41.157
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  ws-opts:
-    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-    headers:
-      Host: jghj-4yv.pages.dev
-  tls: true
-  servername: jghj-4yv.pages.dev
-- name: CA+Cloudflare-52
-  type: trojan
-  server: 172.64.152.23
-  port: 443
-  password: humanity
-  udp: true
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.calmlunch.com
-  tls: true
-  sni: www.calmlunch.com
-- cipher: aes-256-gcm
-  name: XX+未知-34
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.106.248
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: US+GLOBALTELEHOST Corp
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.48
-  type: ss
-  udp: true
-  skip-cert-verify: true
-- name: XX+未知-35
-  type: vless
-  server: 172.105.27.172
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v9-eim.pages.dev
-  tls: true
-  servername: v9-eim.pages.dev
-  client-fingerprint: chrome
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: KR+The Constant Company
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 158.247.218.240
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: GB+OVH
-  type: ss
-  server: 198.244.201.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: US+Maxunity Technology Sdn Bhd
-  type: vless
-  server: 154.211.8.227
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: proxy-34l.pages.dev
-  tls: true
-  servername: proxy-34l.pages.dev
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US+GTHost-14
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.169
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: CA+Cloudflare-53
-  type: trojan
-  server: 162.159.1.30
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  network: ws
-  ws-opts:
-    path: /sherasheba.com/6b777a91
-    headers:
-      Host: ChAnNeL-tElEgRaM.sUrFBoArDv2rAy-221.WoRkErS.DeV
-  tls: true
-  sni: ChAnNeL-tElEgRaM.sUrFBoArDv2rAy-221.WoRkErS.DeV
-  client-fingerprint: chrome
-  alpn:
-  - h3
-  - h2
-  - http/1.1
-- name: XX+未知-36
-  type: vless
-  server: 13.43.225.154
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-54
   type: vmess
-  server: 172.67.187.145
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: CA+Cloudflare-66
+  type: vmess
+  server: 104.17.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -4043,577 +4612,55 @@ proxies:
       Host: ''
   tls: true
   servername: vmess.lbw666.dpdns.org
-- name: US+GTHost-15
-  type: trojan
-  server: 66.163.112.76
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-- name: NL+Oracle Cloud Infrastructure
-  type: vless
-  server: 152.70.58.201
-  port: 443
-  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 52c723e0fad49689
-  servername: www.nvidia.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: IN+GSL Networks Pty-2
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CA+Cloudflare-55
-  type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: edge
-- name: US+Globaltelehost Corp-5
-  type: ss
-  server: 38.83.113.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: JP+JAPAN
-  type: trojan
-  server: ench-snet-app.w-ctrip.cn
-  port: 45503
-  password: b17e9b52db9623bd6c16eea3d7adb5b3
-  udp: true
-  skip-cert-verify: true
-- name: HK+IPXO-4
-  type: vless
-  server: ba59b8x.nl15.fenwould.pics
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 316b961d2852d759
-  servername: ba59b8x.nl15.fenwould.pics
-  client-fingerprint: firefox
-- name: US+RackNerd-2
-  type: vless
-  server: 23.238.110.6
-  port: 443
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: b53f8b8c
-  servername: apple.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: XX+未知-37
-  password: a490467c-f9cc-48a8-a70f-cee03377b971
-  port: 10022
-  server: noded10.gykisjdcth.top
-  skip-cert-verify: true
-  sni: noded10.gykisjdcth.top
-  type: anytls
-  udp: true
-- name: VN+Vinasite Viet NAM Company-2
-  type: vless
-  server: node1.csnety.com
-  port: 16934
-  uuid: 689c6e4f-8974-4fdb-8a35-cf2959277448
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: ca026ad8d3
-  servername: v1-dy.ixigua.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: XX+未知-38
-  type: ss
-  server: 3.253.38.129
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 66oGOgf8zxDKsARlppaE0UkSane1gZBdd8CsLIZtzdg=
-  udp: true
-- name: XX+未知-39
-  type: vless
-  server: 5.180.52.135
-  port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  udp: true
-  tls: true
-  servername: kz1.yndx-game.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: US+Ontario
-  type: ss
-  server: 23.154.136.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: US+Cloudflare-18
-  type: vless
-  server: 104.21.94.139
-  port: 2083
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  udp: true
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP+Oracle Cloud Infrastructure
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- name: NL+Zappie Host
-  type: vless
-  server: 130.12.242.106
-  port: 443
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 15affa0af66dfc79
-  servername: deepl.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision-udp443
-- name: CA+Cloudflare-56
-  type: vless
-  server: 172.66.0.118
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammad38526.pages.dev
-  tls: true
-  servername: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: HK+Datacamp-5
-  type: vless
-  server: 151.247.44.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: JP+Bunny Communications
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
-  udp: true
-  skip-cert-verify: true
-- name: FR+OVH-4
-  password: freeuser1
-  port: 9251
-  server: fr017.freeconnect.link
-  sni: fr017.freeconnect.link
-  tls: true
-  type: http
-  udp: true
-  username: freeuser1
-  skip-cert-verify: true
-- name: XX+未知-40
-  type: vless
-  server: 8.35.211.234
-  port: 443
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  udp: true
-  network: ws
-  ws-opts:
-    path: /en/shows
-    headers:
-      Host: d39333476.pages.dev
-  tls: true
-  servername: d39333476.pages.dev
-  client-fingerprint: chrome
-- name: ES+M247
-  password: None
-  port: 443
-  server: 82.102.17.178
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: HK+Datacamp-6
-  type: vless
-  server: 151.247.44.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: HK+IPXO-5
-  type: vless
-  server: 82.24.145.31
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: fa70d1e471ada5da
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: firefox
-- name: CA+Cloudflare-57
-  type: vless
-  server: 104.16.106.32
-  port: 443
-  uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.notoj58234.workers.dev
-  tls: true
-  servername: worker3.notoj58234.workers.dev
-  client-fingerprint: firefox
-- client-fingerprint: firefox
-  name: XX+未知-41
-  network: xhttp
-  port: 8443
-  server: 31.77.56.141
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  servername: pl2.relaysurf.icu
-  skip-cert-verify: true
-- name: XX+未知-42
-  type: vmess
-  server: 203.24.108.10
-  port: 443
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /A2DJOPFT
-    headers:
-      Host: ''
-  tls: true
-- name: US+GLOBALTELEHOST Corp-2
-  type: ss
-  server: 172.111.38.133
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: KR+The Constant Company-2
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.176.226.66
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: SC+RAPIDSEEDBOX-2
-  type: vless
-  server: 45.130.125.76
-  port: 2096
-  uuid: dd24f07d-5ed1-4e51-8073-5733e904fa88
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjc.ir.alalamtv.net.fararu.com.iranprimer.usip.org.hamshahrionline.ir.alalamtv.net.tasnimnews.com
-  tls: true
-  servername: THin-MInDwHvf6bQUdn.SaMSUNGoveNs.ir
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: XX+未知-43
-  type: vmess
-  server: 94.184.17.137
-  port: 8538
-  uuid: f7669088-5d64-48d7-a39d-8e9148f742a2
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-58
-  type: vless
-  server: 104.18.36.2
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammad38526.pages.dev
-  tls: true
-  servername: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: KR+KOR VULTR-4
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: xmfhlpy.com
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: CH+DataCamp
-  type: ss
-  server: 79.127.184.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: FR+AWS EC2-2
-  type: vless
-  server: 15.224.42.237
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  skip-cert-verify: true
-- name: FR+AWS EC2-3
-  type: vless
-  server: 13.37.92.128
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  skip-cert-verify: true
-- name: CA+Cloudflare-59
-  type: trojan
-  server: 104.26.6.171
-  port: 443
-  password: reinz
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: ''
-  tls: true
-  sni: tsg3.pages.dev
-  client-fingerprint: unsafe
-- name: CA+Cloudflare-60
-  type: vless
-  server: 172.67.74.177
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
-  tls: true
-  servername: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: HK+AWS EC2-2
-  type: trojan
-  server: 95.40.110.184
-  port: 50887
-  password: 6ec301428255a78a1d826988d86cc87e
-  udp: true
-  tls: true
-  sni: www.nintendogames.net
-  skip-cert-verify: true
-- name: RO+M247 Europe SRL
-  port: 9002
-  server: 193.176.84.22
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
 - name: US+Cloudflare-19
   type: trojan
-  server: 104.18.1.196
+  server: 172.64.155.112
   port: 443
-  password: 8ccc5a61-b4f5-4fe4-a394-65890d8f044b
-  udp: true
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ''
-  tls: true
-  sni: space.byu.id.yxls.eu.cc
-  client-fingerprint: chrome
-- name: XX+未知-44
-  type: vless
-  server: 37.143.10.177
-  port: 8433
-  uuid: 20d8153f-1179-40ec-ae8d-c63367152f87
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ''
-    short-id: 7373ce0e1bad35cb
-  servername: cdn.discordapp.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: HK+NetLab Global
-  type: ss
-  server: 64.90.7.12
-  port: 47509
-  cipher: chacha20-ietf-poly1305
-  password: cgnu9tVCvDXc
-  udp: true
-  skip-cert-verify: true
-- name: SE+NetCrafters OU
-  type: vless
-  server: 45.80.228.94
-  port: 443
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  udp: true
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  tls: true
-  servername: iok.yunn.me
-  client-fingerprint: chrome
-- name: ES+Ionos Cloud PL LGR
-  type: vless
-  server: 94.143.138.159
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+      Host: musetest.pages.dev
   tls: true
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  sni: musetest.pages.dev
   client-fingerprint: chrome
-- name: SG+Datacamp-14
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
+- name: GB+Cdn77 LON TEL
+  port: 9443
+  server: 84.17.50.214
   skip-cert-verify: true
-- name: PT+DataCamp
-  port: 443
-  server: 149.22.86.14
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: US+GlobalTeleHost Corp.
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 167.88.61.61
-  servername: cloudflare.com
-  tls: true
+  x-toolall-mihomo: true
+- name: HK+BGP Network-6
   type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: RU+FMNetwork
-  type: vless
-  server: 45.15.156.28
+  server: 27.50.48.6
   port: 443
-  uuid: d0752233-f449-4412-ad9d-4f6095cb6ba2
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
   udp: true
-  network: xhttp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
   tls: true
-  reality-opts:
-    public-key: ''
-    short-id: d3e4f6a0d844
-  servername: es.onespring.site
-  client-fingerprint: firefox
-- name: FR+Tele2 Sverige
-  type: trojan
-  server: 77.216.141.104
-  port: 2083
-  password: 86b37665aed94eb0e1673363e9ea4b6b
+  servername: vless2-8vx.pages.dev
+  client-fingerprint: chrome
+- name: JP+Alibaba.com Singapore E-Commerce Private-5
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  alpn:
-  - h2
-  - http/1.1
   skip-cert-verify: true
-- name: KR+Oracle Cloud Infrastructure-6
+- name: MD+Alexhost SRL
   type: vless
-  server: 152.70.237.30
-  port: 8443
+  server: 94.103.188.145
+  port: 443
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   udp: true
   network: ws
@@ -4624,54 +4671,39 @@ proxies:
   tls: true
   servername: v9-eim.pages.dev
   client-fingerprint: chrome
-  skip-cert-verify: true
-- name: XX+未知-45
-  type: vless
-  server: 185.132.55.146
-  port: 443
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+- name: US+Datacamp-5
+  type: ss
+  server: 40.27.216.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: xhttp
-  tls: true
-  servername: 185.132.55.146
-- name: CA+Cloudflare-61
+  skip-cert-verify: true
+- name: US+Cloudflare-20
   type: vless
-  server: 104.18.40.171
+  server: 172.64.146.44
   port: 443
-  uuid: 8895be79-9817-4011-b81a-14a35a3d328e
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: wallweb-boi.pages.dev
+      Host: xx.jimobenpao.com
   tls: true
-  servername: wallweb-boi.pages.dev
-- name: HK+AWS EC2-3
-  type: ss
-  server: 95.40.120.162
-  port: 8319
-  cipher: chacha20-ietf-poly1305
-  password: ljqdalu13..
-  udp: true
-  skip-cert-verify: true
-- name: JP+Greencloud
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  port: 443
-  server: 185.184.223.135
-  sni: ''
-  type: hysteria2
-- name: US+Cogent Communications
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+- name: BE+Datacamp-6
   type: vless
-  server: 38.125.120.177
-  port: 443
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  server: 82.152.192.30
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   reality-opts:
     public-key: ''
-    short-id: 472c65f5eb2cec18
-  servername: www.apple.com
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 proxy-groups:
